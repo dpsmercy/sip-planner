@@ -6,23 +6,9 @@
 <title>Smart Inspection Planner · 后台</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root {
-  --cream: #F8F5F0; --warm-white: #FDFBF8; --charcoal: #1C1C1E;
-  --c60: rgba(28,28,30,0.6); --c20: rgba(28,28,30,0.2); --c10: rgba(28,28,30,0.1);
-  --gold: #C9A84C; --gold-l: #F0E4C0; --gold-d: #A07830;
-  --teal: #2A7A6F; --teal-l: #E8F4F2;
-  --red: #C0392B; --red-l: #FDECEA;
-  --blue: #1A4A8A; --blue-l: #E8EFF8;
-  --orange: #D4601A; --orange-l: #FDF0E8;
-  --green: #1A7A3A; --green-l: #E8F5EC;
-  --shadow: 0 2px 20px rgba(28,28,30,0.08);
-  --shadow-lg: 0 8px 40px rgba(28,28,30,0.14);
-  --radius: 14px;
-}
+:root{--cream:#F8F5F0;--warm-white:#FDFBF8;--charcoal:#1C1C1E;--c60:rgba(28,28,30,0.6);--c20:rgba(28,28,30,0.2);--c10:rgba(28,28,30,0.1);--gold:#C9A84C;--gold-l:#F0E4C0;--gold-d:#A07830;--teal:#2A7A6F;--teal-l:#E8F4F2;--red:#C0392B;--red-l:#FDECEA;--blue:#1A4A8A;--blue-l:#E8EFF8;--orange:#D4601A;--orange-l:#FDF0E8;--green:#1A7A3A;--green-l:#E8F5EC;--shadow:0 2px 20px rgba(28,28,30,0.08);--shadow-lg:0 8px 40px rgba(28,28,30,0.14);--radius:14px}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--charcoal);min-height:100vh}
-
-/* ── Login ── */
 .login-screen{display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px}
 .login-card{background:var(--warm-white);border-radius:20px;padding:48px 44px;width:100%;max-width:420px;box-shadow:var(--shadow-lg);text-align:center}
 .login-logo{width:60px;height:60px;background:var(--charcoal);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:28px;margin:0 auto 20px}
@@ -35,12 +21,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--charco
 .login-btn{width:100%;padding:14px;background:var(--charcoal);color:#fff;border:none;border-radius:10px;font-size:15px;font-weight:700;font-family:'DM Sans',sans-serif;cursor:pointer;margin-top:8px;transition:all .2s}
 .login-btn:hover{background:#2c2c2e}
 .login-hint{font-size:11px;color:var(--c60);margin-top:16px;line-height:1.5}
-
-/* ── App Shell ── */
-.app{display:none}
-.app.visible{display:flex;flex-direction:column;min-height:100vh}
-
-/* ── Header ── */
+.app{display:none} .app.visible{display:flex;flex-direction:column;min-height:100vh}
 header{background:var(--charcoal);padding:0 36px;display:flex;align-items:center;justify-content:space-between;height:62px;position:sticky;top:0;z-index:100;box-shadow:0 2px 30px rgba(0,0,0,.3)}
 .logo{display:flex;align-items:center;gap:12px}
 .logo-icon{width:34px;height:34px;background:var(--gold);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:17px}
@@ -48,46 +29,29 @@ header{background:var(--charcoal);padding:0 36px;display:flex;align-items:center
 .logo-text span{font-size:10px;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.1em}
 .hdr-right{display:flex;align-items:center;gap:10px}
 .hdr-token{font-size:11px;color:rgba(255,255,255,.5);font-family:'DM Mono',monospace;background:rgba(255,255,255,.07);padding:5px 10px;border-radius:6px}
-.hdr-btn{padding:7px 15px;border-radius:7px;font-size:12px;font-weight:600;cursor:pointer;border:none;font-family:'DM Sans',sans-serif;transition:all .2s}
+.hdr-btn{padding:7px 15px;border-radius:7px;font-size:12px;font-weight:600;cursor:pointer;border:none;transition:all .2s}
 .hdr-btn.outline{background:transparent;border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.75)}
 .hdr-btn.outline:hover{background:rgba(255,255,255,.08)}
 .hdr-btn.gold{background:var(--gold);color:var(--charcoal)}
 .hdr-btn.gold:hover{background:#d4b04c}
-
-/* ── Nav ── */
 nav{background:var(--warm-white);border-bottom:1px solid var(--c10);padding:0 36px;display:flex;gap:0}
-.nav-btn{padding:15px 20px;font-size:13px;font-weight:500;color:var(--c60);cursor:pointer;border:none;background:none;font-family:'DM Sans',sans-serif;border-bottom:2.5px solid transparent;margin-bottom:-1px;transition:all .2s;display:flex;align-items:center;gap:7px}
+.nav-btn{padding:15px 20px;font-size:13px;font-weight:500;color:var(--c60);cursor:pointer;border:none;background:none;border-bottom:2.5px solid transparent;margin-bottom:-1px;transition:all .2s;display:flex;align-items:center;gap:7px}
 .nav-btn.active{color:var(--charcoal);border-bottom-color:var(--gold);font-weight:700}
 .nav-badge{background:var(--gold-l);color:var(--gold-d);font-size:10px;font-weight:700;padding:2px 6px;border-radius:8px}
-
-/* ── Pages ── */
-.page{display:none;padding:28px 36px;flex:1}
-.page.active{display:block}
-
-/* ── Page Header ── */
+.page{display:none;padding:28px 36px;flex:1} .page.active{display:block}
 .page-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}
 .page-header h2{font-family:'Playfair Display',serif;font-size:22px}
 .page-header p{font-size:13px;color:var(--c60);margin-top:3px}
 .page-actions{display:flex;gap:8px}
-
-/* ── Buttons ── */
-.btn{padding:9px 18px;border-radius:9px;border:none;font-size:13px;font-weight:600;font-family:'DM Sans',sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:all .2s}
-.btn.primary{background:var(--charcoal);color:#fff}
-.btn.primary:hover{background:#2c2c2e}
-.btn.gold{background:var(--gold);color:var(--charcoal)}
-.btn.gold:hover{background:#d4b04c;transform:translateY(-1px)}
+.btn{padding:9px 18px;border-radius:9px;border:none;font-size:13px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:all .2s}
+.btn.primary{background:var(--charcoal);color:#fff} .btn.primary:hover{background:#2c2c2e}
+.btn.gold{background:var(--gold);color:var(--charcoal)} .btn.gold:hover{background:#d4b04c}
 .btn.outline{background:transparent;border:1.5px solid var(--c10);color:var(--charcoal)}
-.btn.outline:hover{border-color:var(--c60)}
 .btn.danger{background:var(--red-l);color:var(--red);border:none}
-.btn:disabled{opacity:.5;cursor:not-allowed;transform:none!important}
-
-/* ── Stats row ── */
 .stats-row{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:24px}
 .stat-card{background:var(--warm-white);border:1.5px solid var(--c10);border-radius:var(--radius);padding:16px;text-align:center}
 .stat-val{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;line-height:1}
 .stat-lbl{font-size:11px;color:var(--c60);margin-top:5px;font-weight:500}
-
-/* ── Property Grid ── */
 .prop-grid{display:flex;flex-direction:column;gap:14px}
 .prop-card{background:var(--warm-white);border:1.5px solid var(--c10);border-radius:var(--radius);padding:20px;transition:all .22s;position:relative;animation:fadeUp .3s ease both}
 @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
@@ -96,7 +60,6 @@ nav{background:var(--warm-white);border-bottom:1px solid var(--c10);padding:0 36
 .prop-card.prio-eye{border-left:5px solid var(--teal)}
 .prop-card.prio-none{border-left:5px solid transparent}
 .prop-card.prio-private{border-left:5px solid var(--orange)}
-
 .prop-main{display:flex;gap:16px;align-items:flex-start}
 .prop-body{flex:1;min-width:0}
 .prop-title{font-family:'Playfair Display',serif;font-size:16px;font-weight:600;line-height:1.3;margin-bottom:3px}
@@ -108,197 +71,105 @@ nav{background:var(--warm-white);border-bottom:1px solid var(--c10);padding:0 36
 .tag.type{background:var(--teal-l);color:var(--teal)}
 .tag.private{background:var(--orange-l);color:var(--orange)}
 .tag.no-time{background:var(--red-l);color:var(--red)}
-.tag.synced{background:var(--green-l);color:var(--green)}
-
-.prop-actions-col{display:flex;flex-direction:column;gap:6px;align-items:flex-end;flex-shrink:0}
-.icon-btn{width:32px;height:32px;border-radius:8px;border:1.5px solid var(--c10);background:var(--cream);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:15px;transition:all .15s;user-select:none}
-.icon-btn:hover{border-color:var(--c60)}
+.prop-actions-col{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.icon-btn{width:32px;height:32px;border-radius:8px;border:1.5px solid var(--c10);background:var(--cream);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:15px;transition:all .15s}
 .icon-btn.on-star{background:var(--gold-l);border-color:var(--gold)}
 .icon-btn.on-eye{background:var(--teal-l);border-color:var(--teal)}
-
-/* ── Notes Panel ── */
 .notes-panel{margin-top:14px;border-top:1px solid var(--c10);padding-top:14px}
 .notes-tabs{display:flex;gap:0;margin-bottom:12px;border-bottom:1px solid var(--c10)}
-.ntab{padding:7px 14px;font-size:12px;font-weight:500;color:var(--c60);cursor:pointer;border:none;background:none;font-family:'DM Sans',sans-serif;border-bottom:2px solid transparent;margin-bottom:-1px;transition:all .15s}
+.ntab{padding:7px 14px;font-size:12px;font-weight:500;color:var(--c60);cursor:pointer;border:none;background:none;border-bottom:2px solid transparent;margin-bottom:-1px}
 .ntab.active{color:var(--charcoal);border-bottom-color:var(--gold);font-weight:700}
-.note-area{width:100%;padding:10px 12px;border:1.5px solid var(--c10);border-radius:9px;font-size:13px;font-family:'DM Sans',sans-serif;background:var(--cream);outline:none;resize:vertical;min-height:80px;line-height:1.6;color:var(--charcoal);transition:border-color .2s}
-.note-area:focus{border-color:var(--gold)}
-.note-area::placeholder{color:rgba(28,28,30,.3)}
-.note-save-row{display:flex;justify-content:flex-end;margin-top:7px}
-
-/* ── Rating Stars ── */
+.note-area{width:100%;padding:10px 12px;border:1.5px solid var(--c10);border-radius:9px;font-size:13px;background:var(--cream);outline:none;resize:vertical;min-height:80px;line-height:1.6}
 .rating-row{display:flex;align-items:center;gap:10px;margin-bottom:10px}
-.rating-label{font-size:11px;font-weight:700;color:var(--c60);text-transform:uppercase;letter-spacing:.08em;white-space:nowrap}
-.stars{display:flex;gap:3px}
-.star{font-size:18px;cursor:pointer;opacity:.3;transition:opacity .15s;user-select:none}
-.star.active{opacity:1}
-.checklist{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px}
-.check-item{display:flex;align-items:center;gap:7px;font-size:12px;cursor:pointer;user-select:none}
-.check-item input{accent-color:var(--gold);width:14px;height:14px;cursor:pointer}
-
-/* ── Parking / Bridge alerts ── */
-.parking-alert{margin-top:10px;padding:8px 12px;background:var(--orange-l);border-radius:8px;font-size:11px;color:var(--orange);display:flex;gap:7px;align-items:flex-start}
-.bridge-warn{margin-top:8px;padding:8px 12px;background:var(--red-l);border-radius:8px;font-size:11px;color:var(--red);font-weight:600;display:flex;gap:7px;align-items:center}
-
-/* ── Filters ── */
+.stars{display:flex;gap:3px} .star{font-size:18px;cursor:pointer;opacity:.3} .star.active{opacity:1}
+.parking-alert{margin-top:10px;padding:8px 12px;background:var(--orange-l);border-radius:8px;font-size:11px;color:var(--orange);display:flex;gap:7px}
+.bridge-warn{margin-top:8px;padding:8px 12px;background:var(--red-l);border-radius:8px;font-size:11px;color:var(--red);font-weight:600;display:flex;gap:7px}
 .filters{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap;align-items:center}
-.filter-chip{padding:6px 14px;border-radius:20px;border:1.5px solid var(--c10);font-size:12px;font-weight:500;cursor:pointer;transition:all .18s;user-select:none;background:var(--warm-white)}
+.filter-chip{padding:6px 14px;border-radius:20px;border:1.5px solid var(--c10);font-size:12px;font-weight:500;cursor:pointer;background:var(--warm-white)}
 .filter-chip.active{background:var(--charcoal);color:#fff;border-color:var(--charcoal)}
 .filter-sep{width:1px;height:20px;background:var(--c10)}
-
-/* ── Itinerary ── */
-.generate-cta{background:var(--charcoal);border-radius:18px;padding:30px;text-align:center;margin-bottom:28px;position:relative;overflow:hidden}
-.generate-cta::before{content:'';position:absolute;top:-40px;right:-40px;width:180px;height:180px;background:var(--gold);opacity:.07;border-radius:50%}
-.generate-cta h2{font-family:'Playfair Display',serif;font-size:21px;color:#fff;margin-bottom:7px}
-.generate-cta p{font-size:12px;color:rgba(255,255,255,.55);margin-bottom:20px;line-height:1.6}
-
+.generate-cta{background:var(--charcoal);border-radius:18px;padding:30px;text-align:center;margin-bottom:28px;position:relative;overflow:hidden;color:#fff}
+.generate-cta h2{font-family:'Playfair Display',serif;font-size:21px;margin-bottom:7px}
+.generate-cta p{font-size:12px;color:rgba(255,255,255,.55);margin-bottom:20px}
 .tl-wrap{position:relative;padding-left:36px}
 .tl-wrap::before{content:'';position:absolute;left:10px;top:6px;bottom:6px;width:2px;background:linear-gradient(to bottom,var(--gold),var(--teal));border-radius:2px}
 .tl-item{position:relative;margin-bottom:16px;animation:fadeUp .35s ease both}
 .tl-dot{position:absolute;left:-30px;top:15px;width:16px;height:16px;border-radius:50%;border:3px solid var(--cream);z-index:1}
 .tl-card{background:var(--warm-white);border:1.5px solid var(--c10);border-radius:13px;padding:16px 18px}
-.tl-card.c-star{border-left:5px solid var(--gold)}
-.tl-card.c-eye{border-left:5px solid var(--teal)}
-.tl-card.c-private{border-left:5px solid var(--orange)}
-.tl-card.c-other{border-left:5px solid var(--blue)}
+.tl-card.c-star{border-left:5px solid var(--gold)} .tl-card.c-eye{border-left:5px solid var(--teal)}
 .tl-card.c-transit{background:var(--cream);border:1.5px dashed var(--c10);padding:10px 16px}
 .tl-card.c-lunch{background:var(--gold-l);border:1.5px dashed var(--gold);padding:12px 16px}
 .tl-card.c-bridge{background:var(--red-l);border:1.5px solid rgba(192,57,43,.3);padding:11px 16px}
 .tl-time-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:7px}
 .tl-time{font-family:'DM Mono',monospace;font-size:12px;color:var(--c60)}
-.tl-badge{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:4px}
+.tl-badge{font-size:10px;font-weight:700;padding:3px 8px;border-radius:4px}
 .tl-badge.star{background:var(--gold-l);color:var(--gold-d)}
 .tl-badge.eye{background:var(--teal-l);color:var(--teal)}
-.tl-badge.private{background:var(--orange-l);color:var(--orange)}
-.tl-badge.other{background:var(--blue-l);color:var(--blue)}
-.tl-addr{font-family:'Playfair Display',serif;font-size:14px;font-weight:600;margin-bottom:5px;line-height:1.3}
-.tl-meta{font-size:11px;color:var(--c60);display:flex;flex-wrap:wrap;gap:10px}
-.tl-alert{margin-top:7px;font-size:11px;padding:5px 9px;border-radius:6px;font-weight:600}
-.tl-alert.parking{background:var(--orange-l);color:var(--orange)}
-.tl-alert.bridge{background:var(--red-l);color:var(--red)}
-.tl-note{margin-top:8px;padding:7px 10px;background:var(--cream);border-radius:7px;font-size:11px;color:var(--c60);font-style:italic;line-height:1.5}
-
+.tl-addr{font-family:'Playfair Display',serif;font-size:14px;font-weight:600;margin-bottom:5px}
+.tl-meta{font-size:11px;color:var(--c60);display:flex;gap:10px}
 .summary-bar{background:var(--charcoal);border-radius:14px;padding:20px;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px;color:#fff;text-align:center}
-.sum-val{font-family:'Playfair Display',serif;font-size:22px;color:var(--gold);line-height:1}
+.sum-val{font-family:'Playfair Display',serif;font-size:22px;color:var(--gold)}
 .sum-lbl{font-size:10px;color:rgba(255,255,255,.5);margin-top:4px}
-
-/* ── Private anchor ── */
 .anchor-row{display:flex;gap:8px;align-items:center;margin-top:12px;flex-wrap:wrap}
-.t-input{padding:7px 10px;border-radius:7px;border:1.5px solid var(--c10);background:var(--cream);font-size:12px;font-family:'DM Sans',sans-serif;outline:none;transition:border-color .2s}
-.t-input:focus{border-color:var(--gold)}
+.t-input{padding:7px 10px;border-radius:7px;border:1.5px solid var(--c10);background:var(--cream);font-size:12px}
 .locked-badge{padding:5px 12px;border-radius:6px;background:var(--teal-l);color:var(--teal);font-size:12px;font-weight:700}
-
-/* ── Conflict / Empty ── */
 .conflict-banner{padding:11px 15px;background:var(--red-l);border:1px solid rgba(192,57,43,.2);border-radius:10px;font-size:12px;color:var(--red);display:flex;gap:8px;margin-bottom:16px}
 .empty{text-align:center;padding:56px 20px;color:var(--c60)}
 .empty .ico{font-size:44px;margin-bottom:14px}
 .empty h3{font-family:'Playfair Display',serif;font-size:18px;color:var(--charcoal);margin-bottom:7px}
-.empty p{font-size:13px;line-height:1.6;max-width:280px;margin:0 auto}
-
-/* ── Modal ── */
 .modal-overlay{display:none;position:fixed;inset:0;background:rgba(28,28,30,.55);backdrop-filter:blur(4px);z-index:500;align-items:center;justify-content:center;padding:20px}
 .modal-overlay.open{display:flex}
-.modal{background:var(--warm-white);border-radius:20px;padding:32px;width:100%;max-width:560px;max-height:80vh;overflow-y:auto;box-shadow:var(--shadow-lg);animation:fadeUp .25s ease}
-.modal h3{font-family:'Playfair Display',serif;font-size:19px;margin-bottom:6px}
-.modal-sub{font-size:13px;color:var(--c60);margin-bottom:22px;line-height:1.5}
-.modal-footer{display:flex;gap:8px;justify-content:flex-end;margin-top:24px;padding-top:16px;border-top:1px solid var(--c10)}
-
-/* ── Toast / Loading ── */
-.toast{position:fixed;bottom:24px;right:24px;background:var(--charcoal);color:#fff;padding:12px 18px;border-radius:11px;font-size:13px;font-weight:500;box-shadow:var(--shadow-lg);transform:translateY(80px);opacity:0;transition:all .3s cubic-bezier(.34,1.56,.64,1);z-index:999;max-width:320px}
+.modal{background:var(--warm-white);border-radius:20px;padding:32px;width:100%;max-width:560px;max-height:80vh;overflow-y:auto;box-shadow:var(--shadow-lg)}
+.toast{position:fixed;bottom:24px;right:24px;background:var(--charcoal);color:#fff;padding:12px 18px;border-radius:11px;font-size:13px;font-weight:500;transform:translateY(80px);opacity:0;transition:all .3s;z-index:999}
 .toast.show{transform:translateY(0);opacity:1}
-.toast.ok{border-left:4px solid var(--teal)}
-.toast.err{border-left:4px solid var(--red)}
-.toast.inf{border-left:4px solid var(--gold)}
+.toast.ok{border-left:4px solid var(--teal)} .toast.err{border-left:4px solid var(--red)}
 .loading-overlay{display:none;position:fixed;inset:0;background:rgba(28,28,30,.55);backdrop-filter:blur(4px);z-index:600;align-items:center;justify-content:center;flex-direction:column;gap:14px;color:#fff}
 .loading-overlay.on{display:flex}
 .big-spin{width:44px;height:44px;border:3px solid rgba(255,255,255,.2);border-top-color:var(--gold);border-radius:50%;animation:spin .75s linear infinite}
-.spinner{width:15px;height:15px;border:2px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-
-/* ── AI Provider Cards ── */
-.provider-card{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1.5px solid var(--c10);border-radius:10px;cursor:pointer;transition:all .18s;background:var(--cream);user-select:none}
-.provider-card:hover{border-color:var(--c60)}
+.provider-card{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1.5px solid var(--c10);border-radius:10px;cursor:pointer;background:var(--cream)}
 .provider-card.active{background:var(--charcoal);border-color:var(--charcoal)}
 .provider-card.active .provider-name{color:#fff}
 .provider-card.active .provider-sub{color:rgba(255,255,255,.5)}
-.provider-card.active .provider-check{color:var(--gold)}
 .provider-logo{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;color:#fff;flex-shrink:0}
-.provider-info{flex:1;min-width:0}
-.provider-name{font-size:13px;font-weight:700;line-height:1.2}
+.provider-info{flex:1;min-width:0} .provider-name{font-size:13px;font-weight:700}
 .provider-sub{font-size:10px;color:var(--c60);margin-top:1px}
-.provider-check{font-size:14px;font-weight:700;color:transparent;flex-shrink:0;transition:color .15s}
 .ai-field-group{margin-bottom:14px}
-.ai-field-group label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--c60);display:block;margin-bottom:6px}
-.ai-field-group input,.ai-field-group select{width:100%;padding:10px 12px;border:1.5px solid var(--c10);border-radius:8px;font-size:13px;font-family:'DM Mono',monospace;background:var(--cream);outline:none;color:var(--charcoal);transition:border-color .2s}
-.ai-field-group input:focus,.ai-field-group select:focus{border-color:var(--gold)}
-.ai-field-group .hint{font-size:10px;color:var(--c60);margin-top:4px;line-height:1.5}
-.ai-status-ok{color:var(--teal);font-weight:600}
-.ai-status-err{color:var(--red);font-weight:600}
-
-
-/* ── Region Toggle Panel ── */
+.ai-field-group input, .ai-field-group select{width:100%;padding:10px 12px;border:1.5px solid var(--c10);border-radius:8px;font-size:13px;background:var(--cream);outline:none;color:var(--charcoal)}
 .region-panel{background:var(--warm-white);border:1.5px solid var(--c10);border-radius:var(--radius);padding:16px 18px;margin-bottom:0}
 .region-panel-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
-.region-panel-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--c60)}
-.region-panel-actions{display:flex;gap:6px}
-.region-mini-btn{font-size:11px;color:var(--teal);background:none;border:none;cursor:pointer;font-weight:600;padding:2px 6px;border-radius:4px}
-.region-mini-btn:hover{background:var(--teal-l)}
+.region-panel-title{font-size:11px;font-weight:700;color:var(--c60)}
 .region-toggle-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:7px}
-.region-toggle{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:9px;border:1.5px solid var(--c10);background:var(--cream);cursor:pointer;transition:all .15s;user-select:none;position:relative}
-.region-toggle:hover{border-color:rgba(28,28,30,.3)}
+.region-toggle{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:9px;border:1.5px solid var(--c10);background:var(--cream);cursor:pointer}
 .region-toggle.active{border-color:transparent;color:#fff}
-.region-toggle.active .region-toggle-count{background:rgba(255,255,255,.25);color:#fff}
 .region-toggle-dot{width:9px;height:9px;border-radius:50%;flex-shrink:0}
-.region-toggle-name{font-size:12px;font-weight:600;flex:1;line-height:1.2}
-.region-toggle-en{font-size:9px;opacity:.7;font-weight:400;display:block;margin-top:1px}
-.region-toggle-count{margin-left:auto;font-size:10px;font-weight:700;background:var(--c10);padding:2px 6px;border-radius:8px;flex-shrink:0}
-::-webkit-scrollbar{width:5px}
-::-webkit-scrollbar-thumb{background:rgba(28,28,30,.12);border-radius:3px}
+.region-toggle-name{font-size:12px;font-weight:600;flex:1}
+.region-toggle-count{font-size:10px;font-weight:700;background:var(--c10);padding:2px 6px;border-radius:8px}
+::-webkit-scrollbar{width:5px} ::-webkit-scrollbar-thumb{background:rgba(28,28,30,.12);border-radius:3px}
 </style>
 </head>
 <body>
 
-<!-- Toast & Loading -->
 <div class="toast" id="toast"></div>
-<div class="loading-overlay" id="loadingOverlay">
-  <div class="big-spin"></div>
-  <p style="font-size:13px;color:rgba(255,255,255,.8)" id="loadingMsg">处理中...</p>
-</div>
+<div class="loading-overlay" id="loadingOverlay"><div class="big-spin"></div><p style="font-size:13px;color:rgba(255,255,255,.8)" id="loadingMsg">处理中...</p></div>
 
-<!-- ══ LOGIN SCREEN ══════════════════════════════════════ -->
 <div class="login-screen" id="loginScreen">
   <div class="login-card">
     <div class="login-logo">🗺️</div>
     <h1>Smart Inspection Planner</h1>
     <p>悉尼看房行程规划后台<br>请登录以访问您的房源数据</p>
-    <div class="form-group">
-      <label>邮箱</label>
-      <input type="email" class="form-input" id="loginEmail" placeholder="your@email.com" value="demo@sip.app">
-    </div>
-    <div class="form-group">
-      <label>密码</label>
-      <input type="password" class="form-input" id="loginPassword" placeholder="••••••••" value="demo1234">
-    </div>
+    <div class="form-group"><label>邮箱</label><input type="email" class="form-input" id="loginEmail" value="demo@sip.app"></div>
+    <div class="form-group"><label>密码</label><input type="password" class="form-input" id="loginPassword" value="demo1234"></div>
     <button class="login-btn" onclick="doLogin()">登录后台</button>
-    <p class="login-hint">演示账号：<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="a9cdccc4c6e9dac0d987c8d9d9">[email&#160;protected]</a> / demo1234<br>Extension Token 用于从插件同步房源数据</p>
   </div>
 </div>
 
-<!-- ══ MAIN APP ══════════════════════════════════════════ -->
 <div class="app" id="app">
-
   <header>
-    <div class="logo">
-      <div class="logo-icon">🗺️</div>
-      <div class="logo-text">
-        <h1>Smart Inspection Planner</h1>
-        <span>悉尼看房助手后台</span>
-      </div>
-    </div>
+    <div class="logo"><div class="logo-icon">🗺️</div><div class="logo-text"><h1>Smart Inspection Planner</h1><span>悉尼看房助手后台</span></div></div>
     <div class="hdr-right">
-      <span id="aiStatusBadge" class="ai-badge none" onclick="showPage('settings',document.querySelectorAll('.nav-btn')[3])" title="AI 配置状态">⚠ 未配置 AI</span>
+      <span id="aiStatusBadge" class="hdr-token" onclick="showPage('settings',document.querySelectorAll('.nav-btn')[3])" style="cursor:pointer">⚠ 未配置 AI</span>
       <span class="hdr-token" id="tokenDisplay"></span>
-      <button class="hdr-btn gold" onclick="openImportModal()">＋ 手动添加房源</button>
       <button class="hdr-btn outline" onclick="doLogout()">退出</button>
     </div>
   </header>
@@ -306,1726 +177,338 @@ nav{background:var(--warm-white);border-bottom:1px solid var(--c10);padding:0 36
   <nav>
     <button class="nav-btn active" onclick="showPage('properties',this)">🏠 房源列表 <span class="nav-badge" id="navBadgeProp">0</span></button>
     <button class="nav-btn" onclick="showPage('itinerary',this)">🗓️ 行程规划 <span class="nav-badge" id="navBadgeItin">-</span></button>
-    <button class="nav-btn" onclick="showPage('notes',this)">📝 Inspection Notes <span class="nav-badge" id="navBadgeNotes">0</span></button>
+    <button class="nav-btn" onclick="showPage('notes',this)">📝 笔记与评估 <span class="nav-badge" id="navBadgeNotes">0</span></button>
     <button class="nav-btn" onclick="showPage('settings',this)">⚙️ 设置</button>
   </nav>
 
-  <!-- ── PROPERTIES PAGE ── -->
   <div id="page-properties" class="page active">
     <div class="page-header">
-      <div>
-        <h2>我的房源</h2>
-        <p>从 Chrome 插件同步或手动添加，管理所有待看房源</p>
-      </div>
-      <div class="page-actions">
-        <button class="btn outline" onclick="exportCSV()">⬇ 导出 CSV</button>
-        <button class="btn gold" onclick="showPage('itinerary', document.querySelectorAll('.nav-btn')[1])">🗓 生成行程</button>
-      </div>
+      <div><h2>我的房源</h2><p>从 Chrome 插件同步或手动添加</p></div>
+      <div class="page-actions"><button class="btn gold" onclick="showPage('itinerary', document.querySelectorAll('.nav-btn')[1])">🗓 生成行程</button></div>
     </div>
-
     <div class="stats-row" id="statsRow"></div>
-
-    <!-- Region toggle panel -->
     <div id="regionPanel" style="margin-bottom:16px"></div>
-    <!-- Date / priority / other chips -->
     <div class="filters" id="filtersRow"></div>
-
     <div id="conflictBanner" style="display:none"></div>
     <div id="propGrid" class="prop-grid"></div>
   </div>
 
-  <!-- ── ITINERARY PAGE ── -->
   <div id="page-itinerary" class="page">
-    <div class="page-header">
-      <div>
-        <h2>行程作战图</h2>
-        <p>AI 自动排程，计入悉尼跨桥拥堵、停车缓冲、午休建议</p>
-      </div>
-      <div class="page-actions">
-        <button class="btn outline" onclick="exportItinerary()">📋 导出行程</button>
-      </div>
-    </div>
-
+    <div class="page-header"><div><h2>行程作战图</h2><p>AI 自动排程，计入悉尼跨桥拥堵、停车缓冲</p></div></div>
     <div class="generate-cta" id="generateCta">
       <h2>🗺️ 生成悉尼最优避堵路线</h2>
-      <p>以星标房源为骨架锚点，自动穿插次要房源<br>计入跨桥 +15min · 停车 +8min · 自动午休推荐</p>
-      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px">
-        <select id="transportMode" style="padding:10px 14px;border-radius:9px;border:none;background:rgba(255,255,255,.1);color:#fff;font-size:13px;font-family:'DM Sans',sans-serif;cursor:pointer">
-          <option value="driving">🚗 自驾</option>
-          <option value="transit">🚌 公交</option>
+      <p>以星标房源为骨架，自动穿插次要房源<br>计入跨桥 +15min · 停车 +8min · 自动午休推荐</p>
+      <div style="display:flex;gap:10px;justify-content:center;margin-top:18px">
+        <select id="transportMode" style="padding:10px 14px;border-radius:9px;border:none;background:rgba(255,255,255,.1);color:#fff">
+          <option value="driving">🚗 自驾</option><option value="transit">🚌 公交</option>
         </select>
-        <button class="btn gold" id="genBtn" onclick="generateItinerary()" style="padding:12px 30px;font-size:14px">
-          ✨ 一键生成作战地图
-        </button>
+        <button class="btn gold" id="genBtn" onclick="generateItinerary()" style="padding:12px 30px">✨ 一键生成作战地图</button>
       </div>
     </div>
-
     <div id="itineraryOutput" style="display:none">
       <div id="timelineWrap"></div>
       <div id="summaryBar"></div>
     </div>
   </div>
 
-  <!-- ── NOTES PAGE ── -->
   <div id="page-notes" class="page">
-    <div class="page-header">
-      <div>
-        <h2>Inspection Notes</h2>
-        <p>记录每次看房的第一印象、评分与关键发现</p>
-      </div>
-    </div>
+    <div class="page-header"><div><h2>Inspection Notes</h2><p>记录每次看房的评分与关键发现</p></div></div>
     <div id="notesGrid" class="prop-grid"></div>
   </div>
 
-  <!-- ── SETTINGS PAGE ── -->
   <div id="page-settings" class="page">
     <div class="page-header"><div><h2>设置</h2><p>AI 配置、API 密钥与 Extension 同步</p></div></div>
     <div style="max-width:600px;display:flex;flex-direction:column;gap:20px">
-
-      <!-- AI Provider Card -->
       <div style="background:var(--warm-white);border:1.5px solid var(--c10);border-radius:var(--radius);padding:24px">
-        <h3 style="font-size:15px;font-weight:700;margin-bottom:4px">🤖 AI 提供商</h3>
-        <p style="font-size:12px;color:var(--c60);margin-bottom:18px;line-height:1.6">选择用于生成行程规划的 AI，填入对应的 API Key 即可使用</p>
-
-        <!-- Provider selector -->
+        <h3 style="font-size:15px;font-weight:700;margin-bottom:18px">🤖 AI 提供商配置</h3>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px" id="providerGrid">
-          <div class="provider-card active" data-provider="claude" onclick="selectProvider('claude',this)">
-            <div class="provider-logo" style="background:#D4771A">🔶</div>
-            <div class="provider-info">
-              <div class="provider-name">Claude</div>
-              <div class="provider-sub">Anthropic · claude-sonnet</div>
-            </div>
-            <div class="provider-check" id="check-claude">✓</div>
-          </div>
-          <div class="provider-card" data-provider="openai" onclick="selectProvider('openai',this)">
-            <div class="provider-logo" style="background:#10A37F">⬡</div>
-            <div class="provider-info">
-              <div class="provider-name">ChatGPT</div>
-              <div class="provider-sub">OpenAI · gpt-4o</div>
-            </div>
-            <div class="provider-check" id="check-openai"></div>
-          </div>
-          <div class="provider-card" data-provider="gemini" onclick="selectProvider('gemini',this)">
-            <div class="provider-logo" style="background:#4285F4">✦</div>
-            <div class="provider-info">
-              <div class="provider-name">Gemini</div>
-              <div class="provider-sub">Google · gemini-1.5-pro</div>
-            </div>
-            <div class="provider-check" id="check-gemini"></div>
-          </div>
-          <div class="provider-card" data-provider="custom" onclick="selectProvider('custom',this)">
-            <div class="provider-logo" style="background:#6366F1">⚙</div>
-            <div class="provider-info">
-              <div class="provider-name">自定义</div>
-              <div class="provider-sub">OpenAI 兼容接口</div>
-            </div>
-            <div class="provider-check" id="check-custom"></div>
-          </div>
+          <div class="provider-card active" data-provider="claude" onclick="selectProvider('claude')"><div class="provider-logo" style="background:#D4771A">🔶</div><div class="provider-info"><div class="provider-name">Claude</div></div></div>
+          <div class="provider-card" data-provider="openai" onclick="selectProvider('openai')"><div class="provider-logo" style="background:#10A37F">⬡</div><div class="provider-info"><div class="provider-name">OpenAI</div></div></div>
+          <div class="provider-card" data-provider="gemini" onclick="selectProvider('gemini')"><div class="provider-logo" style="background:#4285F4">✦</div><div class="provider-info"><div class="provider-name">Gemini</div></div></div>
         </div>
-
-        <!-- Dynamic config fields -->
         <div id="aiConfigFields"></div>
-
-        <!-- Test + Save -->
         <div style="display:flex;gap:8px;margin-top:14px">
-          <button class="btn outline" onclick="testAIConnection()" id="testBtn">🧪 测试连接</button>
+          <button class="btn outline" onclick="testAIConfig()" id="testBtn">🧪 测试连接</button>
           <button class="btn primary" onclick="saveAIConfig()">保存配置</button>
-          <span id="aiStatus" style="font-size:12px;color:var(--c60);align-self:center;margin-left:4px"></span>
         </div>
       </div>
-
-      <!-- Current config summary -->
-      <div id="aiConfigSummary" style="background:var(--teal-l);border:1.5px solid rgba(42,122,111,.2);border-radius:var(--radius);padding:16px 20px;display:none">
-        <div style="display:flex;align-items:center;gap:10px">
-          <span style="font-size:18px" id="summaryIcon">🤖</span>
-          <div>
-            <div style="font-size:13px;font-weight:700;color:var(--teal)" id="summaryTitle">已连接</div>
-            <div style="font-size:11px;color:var(--c60)" id="summaryDesc"></div>
-          </div>
-          <button class="btn outline" onclick="clearAIConfig()" style="margin-left:auto;font-size:11px;padding:5px 10px">断开</button>
-        </div>
-      </div>
-
-      <!-- Extension Token -->
       <div style="background:var(--warm-white);border:1.5px solid var(--c10);border-radius:var(--radius);padding:24px">
         <h3 style="font-size:15px;font-weight:700;margin-bottom:5px">Extension 同步 Token</h3>
-        <p style="font-size:12px;color:var(--c60);margin-bottom:14px;line-height:1.6">将此 Token 填入 Chrome 插件，即可一键同步已保存的房源</p>
+        <p style="font-size:12px;color:var(--c60);margin-bottom:14px">将此 Token 填入 Chrome 插件，即可一键同步已保存的房源</p>
         <div style="display:flex;gap:8px">
-          <input type="text" id="tokenInput" class="form-input" style="font-family:'DM Mono',monospace;font-size:13px" readonly>
-          <button class="btn outline" onclick="copyToken()">复制</button>
-          <button class="btn danger" onclick="regenerateToken()">重新生成</button>
+          <input type="text" id="tokenInput" class="form-input" readonly>
+          <button class="btn outline" onclick="navigator.clipboard.writeText(document.getElementById('tokenInput').value);showToast('✅ 复制成功','ok')">复制</button>
         </div>
-      </div>
-
-      <!-- Import -->
-      <div style="background:var(--warm-white);border:1.5px solid var(--c10);border-radius:var(--radius);padding:24px">
-        <h3 style="font-size:15px;font-weight:700;margin-bottom:5px">手动导入数据</h3>
-        <p style="font-size:12px;color:var(--c60);margin-bottom:14px">将 Extension 导出的 JSON 粘贴到此处</p>
-        <textarea id="jsonImport" class="note-area" style="min-height:100px;font-family:'DM Mono',monospace;font-size:11px" placeholder='[{"address":"...","suburb":"..."}]'></textarea>
-        <div style="margin-top:10px"><button class="btn primary" onclick="importJSON()">📥 导入 JSON</button></div>
-      </div>
-
-      <!-- Danger -->
-      <div style="background:var(--warm-white);border:1.5px solid var(--c10);border-radius:var(--radius);padding:24px">
-        <h3 style="font-size:15px;font-weight:700;margin-bottom:5px">危险操作</h3>
-        <button class="btn danger" onclick="clearAllData()" style="margin-top:10px">🗑 清空所有房源数据</button>
       </div>
     </div>
   </div>
 
-
-<!-- ══ EDIT PROPERTY MODAL ═════════════════════════════ -->
-<div class="modal-overlay" id="editModal">
-  <div class="modal" style="max-width:640px">
-    <h3 id="editModalTitle">✏️ 编辑房源</h3>
-    <p class="modal-sub" id="editModalSub"></p>
-    <input type="hidden" id="editPropId">
-
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
-      <div class="form-group" style="grid-column:1/-1">
-        <label>门牌号 + 街道名</label>
-        <input type="text" class="form-input" id="edit-address" placeholder="45 Bardwell Road">
+  <div class="modal-overlay" id="editModal">
+    <div class="modal">
+      <h3 id="editModalTitle">✏️ 编辑房源</h3>
+      <input type="hidden" id="editPropId">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px">
+        <div class="form-group" style="grid-column:1/-1"><label>地址</label><input type="text" class="form-input" id="edit-address"></div>
+        <div class="form-group"><label>Suburb</label><input type="text" class="form-input" id="edit-suburb"></div>
+        <div class="form-group"><label>邮编</label><input type="text" class="form-input" id="edit-postcode"></div>
+        <div class="form-group"><label>价格</label><input type="text" class="form-input" id="edit-price"></div>
       </div>
-      <div class="form-group">
-        <label>Suburb</label>
-        <input type="text" class="form-input" id="edit-suburb" placeholder="Mosman">
+      <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:20px">
+        <button class="btn outline" onclick="document.getElementById('editModal').classList.remove('open')">取消</button>
+        <button class="btn primary" onclick="saveEditModal()">💾 保存</button>
       </div>
-      <div class="form-group">
-        <label>邮编</label>
-        <input type="text" class="form-input" id="edit-postcode" placeholder="2088" maxlength="4">
-      </div>
-      <div class="form-group">
-        <label>房产类型</label>
-        <select class="form-input" id="edit-type">
-          <option value="house">House</option>
-          <option value="apartment">Apartment / Unit</option>
-          <option value="townhouse">Townhouse</option>
-          <option value="duplex">Duplex</option>
-          <option value="block of units">Block of Units</option>
-          <option value="acreage">Acreage</option>
-          <option value="land">Land</option>
-        </select>
-      </div>
-      <div class="form-group">
-        <label>价格</label>
-        <input type="text" class="form-input" id="edit-price" placeholder="$1,200,000 或 Contact Agent">
-      </div>
-      <div class="form-group">
-        <label>卧室 Bedrooms</label>
-        <input type="number" class="form-input" id="edit-bedrooms" placeholder="3" min="0" max="20">
-      </div>
-      <div class="form-group">
-        <label>卫浴 Bathrooms</label>
-        <input type="number" class="form-input" id="edit-bathrooms" placeholder="2" min="0" max="20">
-      </div>
-      <div class="form-group">
-        <label>车位 Parking</label>
-        <input type="number" class="form-input" id="edit-parking" placeholder="1" min="0" max="10">
-      </div>
-      <div class="form-group">
-        <label>看房类型</label>
-        <select class="form-input" id="edit-inspType">
-          <option value="public">Open Home（公开看房）</option>
-          <option value="private">私人预约</option>
-        </select>
-      </div>
-    </div>
-
-    <!-- Inspection times -->
-    <div style="margin-top:4px">
-      <label style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--c60);display:block;margin-bottom:8px">开放看房时间</label>
-      <div id="editInspTimes"></div>
-      <button class="btn outline" style="margin-top:8px;font-size:12px" onclick="addEditInspTime()">＋ 添加时间</button>
-    </div>
-
-    <div class="modal-footer">
-      <button class="btn outline" onclick="closeModal('editModal')">取消</button>
-      <button class="btn primary" onclick="saveEditModal()">💾 保存</button>
     </div>
   </div>
-</div>
 
-</div><!-- /app -->
-
-<!-- ══ IMPORT MODAL ══════════════════════════════════════ -->
-<div class="modal-overlay" id="importModal">
-  <div class="modal" style="max-width:600px">
-    <h3>添加房源</h3>
-    <p class="modal-sub">粘贴链接让 AI 自动抓取，或手动填写（适合 Off-Market 无链接房源）</p>
-
-    <!-- Tab switcher -->
-    <div style="display:flex;gap:0;border-bottom:1.5px solid var(--c10);margin-bottom:20px">
-      <button class="ntab active" id="importTab-url"  onclick="switchImportTab('url')">🔗 粘贴链接</button>
-      <button class="ntab"        id="importTab-manual" onclick="switchImportTab('manual')">✏️ 手动填写</button>
-    </div>
-
-    <!-- TAB: URL paste -->
-    <div id="importPane-url">
-      <div class="form-group">
-        <label>房源链接（每行一个，支持批量）</label>
-        <textarea class="note-area" id="urlBatchInput" rows="4"
-          placeholder="https://www.domain.com.au/property-house-nsw-mosman-2088-2019123456&#10;https://www.realestate.com.au/property/house-nsw-cremorne-2090-130000001&#10;&#10;支持 domain.com.au 和 realestate.com.au"></textarea>
-      </div>
-      <div style="background:var(--blue-l);border-radius:9px;padding:11px 14px;font-size:12px;color:var(--blue);line-height:1.6">
-        💡 系统通过 AI 搜索工具直接抓取页面信息，提取地址、房型、卧室/卫浴数、看房时间等。支持 Domain.com.au 和 realestate.com.au。
-      </div>
-    </div>
-
-    <!-- TAB: Manual -->
-    <div id="importPane-manual" style="display:none">
-      <div class="form-group">
-        <label>房源链接（可选）</label>
-        <input type="url" class="form-input" id="manualUrl" placeholder="https://www.domain.com.au/property-... （无链接可留空）">
-      </div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
-      <div class="form-group">
-        <label>门牌号 + 街道</label>
-        <input type="text" class="form-input" id="manualAddress" placeholder="45 Bardwell Road">
-      </div>
-      <div class="form-group">
-        <label>Suburb</label>
-        <input type="text" class="form-input" id="manualSuburb" placeholder="Mosman">
-      </div>
-      <div class="form-group">
-        <label>邮编</label>
-        <input type="text" class="form-input" id="manualPostcode" placeholder="2088">
-      </div>
-      <div class="form-group">
-        <label>挂牌价格</label>
-        <input type="text" class="form-input" id="manualPrice" placeholder="$2,500,000">
-      </div>
-      <div class="form-group">
-        <label>房源类型</label>
-        <select class="form-input" id="manualType">
-          <option value="house">House</option>
-          <option value="apartment">Apartment</option>
-          <option value="townhouse">Townhouse</option>
-          <option value="unit">Unit</option>
-        </select>
-      </div>
-      <div class="form-group">
-        <label>Open Home 类型</label>
-        <select class="form-input" id="manualInspType">
-          <option value="public">Public Open Home</option>
-          <option value="private">Private Inspection</option>
-        </select>
-      </div>
-    </div>
-    <div id="inspTimeSection">
-      <div class="form-group">
-        <label>Open Home 日期</label>
-        <input type="date" class="form-input" id="manualDate">
-      </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
-        <div class="form-group">
-          <label>开始时间</label>
-          <input type="time" class="form-input" id="manualStart" value="10:00">
-        </div>
-        <div class="form-group">
-          <label>结束时间</label>
-          <input type="time" class="form-input" id="manualEnd" value="10:30">
-        </div>
-      </div>
-    </div>
-    </div><!-- /importPane-manual -->
-
-    <div class="modal-footer">
-      <button class="btn outline" onclick="closeModal('importModal')">取消</button>
-      <button class="btn primary" id="importModalBtn" onclick="handleImportSubmit()">
-        <span id="importModalBtnLabel">🔍 AI 抓取</span>
-      </button>
-    </div>
-  </div>
-</div>
-
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-// ══════════════════════════════════════════════════════════
-// STATE
-// ══════════════════════════════════════════════════════════
+</div><script>
+// ══ CORE LOGIC ══
 let properties = [];
 let currentUser = null;
 let currentToken = '';
-let activeFilters = { priority: 'all', date: 'all', region: 'all' };
+let activeFilters = { priority: 'all', date: 'all' };
+let activeRegions = new Set();
+let aiProvider = 'claude';
 let transportMode = 'driving';
 
-// ══════════════════════════════════════════════════════════
-// GEO / PARKING
-// ══════════════════════════════════════════════════════════
-// ── Sydney precise region map ────────────────────────────────
-// Axes: Sydney Harbour Bridge (N/S), Parramatta River (E/W)
-// ── Sydney 11-zone region map ───────────────────────────────────
-// Logic: Sydney Harbour Bridge (N/S axis), Parramatta River (E/W axis)
-// IMPORTANT: Tested in ORDER — more specific ranges must come before broader ones
 const REGIONS = [
-
-  // ── NORTH OF HARBOUR BRIDGE ─────────────────────────────────
-  { id:'lower-north', name:'下北岸', nameEn:'Lower North Shore', color:'#3B82F6',
-    desc:'North Sydney, Mosman, Cremorne, Neutral Bay, Kirribilli, Cammeray, Artarmon, Crows Nest',
-    test: n => (n>=2060&&n<=2065)||(n>=2088&&n<=2091) },
-
-  { id:'upper-north', name:'上北岸', nameEn:'Upper North Shore', color:'#8B5CF6',
-    desc:'Lane Cove, Chatswood, Roseville, Lindfield, Gordon, Pymble, Killara, St Ives, Turramurra, Wahroonga, Hornsby',
-    test: n => (n>=2066&&n<=2077)||(n>=2079&&n<=2087)||(n>=2092&&n<=2094) },
-
-  { id:'north-beach', name:'北海滩', nameEn:'Northern Beaches', color:'#06B6D4',
-    desc:'Manly, Freshwater, Dee Why, Collaroy, Narrabeen, Warriewood, Newport, Avalon, Palm Beach',
-    test: n => n>=2095&&n<=2108 },
-
-  { id:'northwest', name:'西北区', nameEn:'North West / Hills', color:'#A855F7',
-    desc:'Baulkham Hills, Castle Hill, West Pennant Hills, Kellyville, Rouse Hill, Bella Vista, Norwest, Dural',
-    test: n => n>=2153&&n<=2159 },
-
-  // ── SOUTH OF HARBOUR BRIDGE ─────────────────────────────────
-  { id:'cbd', name:'CBD/内城', nameEn:'CBD & Inner City', color:'#EF4444',
-    desc:'Sydney CBD, Surry Hills, Kings Cross, Pyrmont, Ultimo, Redfern, Alexandria, Waterloo, Zetland',
-    test: n => n>=2000&&n<=2019 },
-
-  { id:'eastern', name:'东区', nameEn:'Eastern Suburbs', color:'#F59E0B',
-    desc:'Paddington, Bondi, Double Bay, Vaucluse, Rose Bay, Coogee, Randwick, Maroubra',
-    test: n => n>=2020&&n<=2036 },
-
-  { id:'inner-west', name:'内西区', nameEn:'Inner West', color:'#10B981',
-    desc:'Glebe, Rozelle, Balmain, Leichhardt, Annandale, Newtown, Marrickville, Dulwich Hill, Strathfield, Burwood',
-    test: n => (n>=2037&&n<=2058)||(n>=2130&&n<=2141)||(n>=2200&&n<=2212) },
-
-  { id:'south', name:'南区', nameEn:'Sutherland & St George', color:'#14B8A6',
-    desc:'Kogarah, Hurstville, Sutherland, Cronulla, Miranda, Caringbah, Engadine',
-    test: n => n>=2217&&n<=2234 },
-
-  { id:'western', name:'大西区', nameEn:'Western Sydney', color:'#6366F1',
-    desc:'Parramatta, Ryde, Epping, Eastwood, Blacktown, Seven Hills, Penrith, Wentworthville',
-    test: n => (n>=2112&&n<=2126)||(n>=2142&&n<=2152)||(n>=2745&&n<=2770) },
-
-  { id:'southwest', name:'西南区', nameEn:'South West', color:'#EC4899',
-    desc:'Bankstown, Liverpool, Fairfield, Campbelltown, Camden',
-    test: n => (n>=2163&&n<=2199)||(n>=2556&&n<=2571) },
-
-  { id:'other', name:'其他', nameEn:'Other', color:'#9CA3AF',
-    desc:'Central Coast, Blue Mountains, Hunter Valley & beyond',
-    test: () => true },
+  {id:'lower-north',name:'下北岸',color:'#3B82F6',test:n=>(n>=2060&&n<=2065)||(n>=2088&&n<=2091)},
+  {id:'upper-north',name:'上北岸',color:'#8B5CF6',test:n=>(n>=2066&&n<=2077)||(n>=2079&&n<=2087)||(n>=2092&&n<=2094)},
+  {id:'north-beach',name:'北海滩',color:'#06B6D4',test:n=>n>=2095&&n<=2108},
+  {id:'cbd',name:'CBD/内城',color:'#EF4444',test:n=>n>=2000&&n<=2019},
+  {id:'eastern',name:'东区',color:'#F59E0B',test:n=>n>=2020&&n<=2036},
+  {id:'inner-west',name:'内西区',color:'#10B981',test:n=>(n>=2037&&n<=2058)||(n>=2130&&n<=2141)||(n>=2200&&n<=2212)},
+  {id:'other',name:'其他',color:'#9CA3AF',test:()=>true}
 ];
 const detectRegion = pc => { const n=parseInt(pc); return REGIONS.find(r=>r.test(n))||REGIONS[REGIONS.length-1]; };
 const isNorth = pc => { const n=parseInt(pc); return n>=2060&&n<=2120; };
 const isCrossBridge = (a,b) => isNorth(a)!==isNorth(b);
-const PARKING_TIGHT = new Set(['surry hills','glebe','newtown','paddington','bondi','redfern','darlinghurst','pyrmont','ultimo','chippendale','balmain','rozelle','annandale','leichhardt','erskineville','alexandria','kirribilli','milsons point','manly','mosman','crows nest']);
+const PARKING_TIGHT = new Set(['surry hills','glebe','newtown','paddington','bondi','redfern','balmain','leichhardt']);
 const hasParking = s => PARKING_TIGHT.has((s||'').toLowerCase());
-const hexA = (hex,a) => { const r=parseInt(hex.slice(1,3),16),g=parseInt(hex.slice(3,5),16),b=parseInt(hex.slice(5,7),16); return `rgba(${r},${g},${b},${a})`; };
 
-// ══════════════════════════════════════════════════════════
-// AUTH
-// ══════════════════════════════════════════════════════════
+// ══ AUTH & STORAGE ══
 function doLogin() {
-  const email = document.getElementById('loginEmail').value.trim();
-  const pwd   = document.getElementById('loginPassword').value;
-  if (!email || !pwd) return showToast('请填写邮箱和密码','err');
-  // Demo auth — replace with real API call
-  if (email && pwd.length >= 6) {
-    currentUser = { email, name: email.split('@')[0] };
-    currentToken = 'SIP-' + btoa(email).replace(/[^A-Z0-9]/gi,'').substring(0,12).toUpperCase();
+  const email = document.getElementById('loginEmail').value;
+  if(email) {
+    currentUser = { email };
+    currentToken = 'SIP-' + btoa(email).substring(0,12).toUpperCase();
     document.getElementById('loginScreen').style.display = 'none';
     document.getElementById('app').classList.add('visible');
     document.getElementById('tokenDisplay').textContent = currentToken;
     document.getElementById('tokenInput').value = currentToken;
-    loadFromStorage();
-    const savedAI = loadAIConfig();
-    if (savedAI._provider) { aiProvider = savedAI._provider; }
-    renderAIConfigFields();
-    updateAIBadge();
-    showToast(`欢迎回来，${currentUser.name} 👋`,'ok');
-  } else {
-    showToast('密码至少 6 位','err');
+    loadFromStorage(); renderAIConfigFields(); updateAIBadge();
   }
 }
-
 function doLogout() {
   saveToStorage();
   document.getElementById('loginScreen').style.display = 'flex';
   document.getElementById('app').classList.remove('visible');
-  currentUser = null;
 }
-
-// ══════════════════════════════════════════════════════════
-// STORAGE (localStorage as demo backend)
-// ══════════════════════════════════════════════════════════
-function saveToStorage() {
-  if (!currentUser) return;
-  localStorage.setItem('sip_properties_' + currentUser.email, JSON.stringify(properties));
-}
-
+function saveToStorage() { localStorage.setItem('sip_props', JSON.stringify(properties)); }
 function loadFromStorage() {
-  if (!currentUser) return;
-  const saved = localStorage.getItem('sip_properties_' + currentUser.email);
-  if (saved) {
-    properties = JSON.parse(saved);
-    properties.forEach(p => { if (!p.region) p.region = detectRegion(p.postcode); });
-  } else {
-    loadDemoData();
-  }
+  const saved = localStorage.getItem('sip_props');
+  if(saved) { properties = JSON.parse(saved); properties.forEach(p=>{if(!p.region)p.region=detectRegion(p.postcode);}); }
+  else { loadDemoData(); }
+  activeRegions = new Set(REGIONS.map(r=>r.id));
   refreshAll();
-}
-
-// ══════════════════════════════════════════════════════════
-// SYNC ENDPOINT (receives data from Chrome Extension)
-// ══════════════════════════════════════════════════════════
-// In a real deployment this would be a server endpoint.
-// For demo: Extension can POST to /api/sync with Bearer token,
-// and this page polls localStorage or uses BroadcastChannel.
-function receiveSyncData(newProps) {
-  let added = 0;
-  newProps.forEach(p => {
-    const existing = properties.findIndex(x => x.url === p.url);
-    if (existing >= 0) { properties[existing] = { ...properties[existing], ...p }; }
-    else { p.region = detectRegion(p.postcode); properties.push(p); added++; }
+  
+  // 监听来自 Extension 的数据 (通过 localStorage 共享，如果同域的话)
+  window.addEventListener('storage', (e) => {
+    if (e.key === 'sip_properties') {
+       try {
+         const newProps = JSON.parse(e.newValue || '[]');
+         newProps.forEach(p => {
+             if (!properties.find(x => x.url === p.url)) {
+                 p.region = detectRegion(p.postcode);
+                 properties.push(p);
+             }
+         });
+         saveToStorage(); refreshAll();
+       } catch(err){}
+    }
   });
-  saveToStorage();
-  refreshAll();
-  showToast(`✅ 已同步 ${added} 个新房源`, 'ok');
 }
 
-// ══════════════════════════════════════════════════════════
-// RENDER
-// ══════════════════════════════════════════════════════════
-function refreshAll() { renderStats(); renderRegionPanel(); renderFilters(); renderProperties(); renderNotes(); updateNavBadges(); }
-
+// ══ RENDER ══
+function refreshAll() {
+  document.getElementById('navBadgeProp').textContent = properties.length;
+  renderStats(); renderFilters(); renderRegionPanel(); renderProperties(); renderNotes();
+}
 function renderStats() {
-  const pub = properties.filter(p=>p.inspectionType==='public');
-  const priv = properties.filter(p=>p.inspectionType==='private');
-  const stars = properties.filter(p=>p.priority==='star');
-  const withNotes = properties.filter(p=>p.inspectionNotes?.trim()||p.rating>0);
+  const stars = properties.filter(p=>p.priority==='star').length;
   document.getElementById('statsRow').innerHTML = `
-    <div class="stat-card"><div class="stat-val">${properties.length}</div><div class="stat-lbl">全部房源</div></div>
-    <div class="stat-card"><div class="stat-val" style="color:var(--gold)">${stars.length}</div><div class="stat-lbl">⭐ 重点</div></div>
-    <div class="stat-card"><div class="stat-val" style="color:var(--teal)">${pub.length}</div><div class="stat-lbl">📅 Open Home</div></div>
-    <div class="stat-card"><div class="stat-val" style="color:var(--orange)">${priv.length}</div><div class="stat-lbl">🔒 需预约</div></div>
-    <div class="stat-card"><div class="stat-val" style="color:var(--blue)">${withNotes.length}</div><div class="stat-lbl">📝 有笔记</div></div>`;
+    <div class="stat-card"><div class="stat-val">${properties.length}</div><div class="stat-lbl">全部</div></div>
+    <div class="stat-card"><div class="stat-val" style="color:var(--gold)">${stars}</div><div class="stat-lbl">⭐ 重点</div></div>
+    <div class="stat-card"><div class="stat-val" style="color:var(--orange)">${properties.filter(p=>p.inspectionType==='private').length}</div><div class="stat-lbl">🔒 预约</div></div>
+  `;
 }
-
+function renderRegionPanel() {
+  const panel = document.getElementById('regionPanel');
+  const counts = {}; REGIONS.forEach(r=>counts[r.id]=0);
+  properties.forEach(p=>{counts[p.region?.id||'other']++;});
+  panel.innerHTML = `<div class="region-panel"><div class="region-panel-header"><span class="region-panel-title">📍 按区域筛选</span></div>
+    <div class="region-toggle-grid">
+      ${REGIONS.map(r=>{
+        if(counts[r.id]===0 && r.id!=='other') return '';
+        const act = activeRegions.has(r.id);
+        return `<div class="region-toggle ${act?'active':''}" style="${act?`background:${r.color};border-color:${r.color}`:''}" onclick="toggleRegion('${r.id}')">
+          <div class="region-toggle-dot" style="background:${act?'#fff':r.color}"></div>
+          <div class="region-toggle-name" style="${act?'color:#fff':''}">${r.name}</div>
+          <div class="region-toggle-count" style="${act?'background:rgba(255,255,255,.2);color:#fff':''}">${counts[r.id]}</div>
+        </div>`;
+      }).join('')}
+    </div></div>`;
+}
+function toggleRegion(id) { activeRegions.has(id)?activeRegions.delete(id):activeRegions.add(id); renderProperties(); renderRegionPanel(); }
 function renderFilters() {
   const dates = [...new Set(properties.flatMap(p=>p.inspections||[]).map(i=>i.date).filter(Boolean))].sort();
-  const regions = [...new Set(properties.map(p=>p.region?.name).filter(Boolean))];
-
-  let html = `
-    <span style="font-size:11px;font-weight:700;color:var(--c60);text-transform:uppercase;letter-spacing:.08em">优先级</span>
-    ${['all','star','eye','none','private'].map(v=>
-      `<div class="filter-chip ${activeFilters.priority===v?'active':''}" onclick="setFilter('priority','${v}',this)">
-        ${v==='all'?'全部':v==='star'?'⭐ 重点':v==='eye'?'👀 次要':v==='none'?'普通':'🔒 预约'}
-      </div>`).join('')}
-    <div class="filter-sep"></div>
-    <span style="font-size:11px;font-weight:700;color:var(--c60);text-transform:uppercase;letter-spacing:.08em">日期</span>
-    <div class="filter-chip ${activeFilters.date==='all'?'active':''}" onclick="setFilter('date','all',this)">全部</div>
-    ${dates.map(d=>{
-      const lbl=new Date(d+'T00:00:00').toLocaleDateString('zh-CN',{month:'short',day:'numeric',weekday:'short'});
-      return `<div class="filter-chip ${activeFilters.date===d?'active':''}" onclick="setFilter('date','${d}',this)">${lbl}</div>`;
-    }).join('')}`;
-
-  document.getElementById('filtersRow').innerHTML = html;
+  document.getElementById('filtersRow').innerHTML = `
+    <span style="font-size:11px;font-weight:700;color:var(--c60)">优先级</span>
+    ${['all','star','eye','none','private'].map(v=>`<div class="filter-chip ${activeFilters.priority===v?'active':''}" onclick="activeFilters.priority='${v}';renderFilters();renderProperties()">${v==='all'?'全部':v}</div>`).join('')}
+    <div class="filter-sep"></div><span style="font-size:11px;font-weight:700;color:var(--c60)">日期</span>
+    <div class="filter-chip ${activeFilters.date==='all'?'active':''}" onclick="activeFilters.date='all';renderFilters();renderProperties()">全部</div>
+    ${dates.map(d=>`<div class="filter-chip ${activeFilters.date===d?'active':''}" onclick="activeFilters.date='${d}';renderFilters();renderProperties()">${d}</div>`).join('')}
+  `;
 }
-
-function setFilter(key, val) {
-  activeFilters[key] = val;
-  renderFilters();
-  renderProperties();
-}
-
-function getFiltered() {
-  return properties.filter(p => {
-    // Region filter
-    const rid = p.region?.id || 'other';
-    if (!activeRegions.has(rid) && !activeRegions.has('other')) return false;
-    if (!activeRegions.has(rid)) return false;
-
-    // Priority filter
-    if (activeFilters.priority !== 'all') {
-      if (activeFilters.priority === 'private' && p.inspectionType !== 'private') return false;
-      if (activeFilters.priority !== 'private' && p.priority !== activeFilters.priority && activeFilters.priority !== 'all') return false;
-    }
-    // Date filter
-    if (activeFilters.date !== 'all' && p.inspectionType === 'public') {
-      return (p.inspections||[]).some(i=>i.date===activeFilters.date);
-    }
+function renderProperties() {
+  const filtered = properties.filter(p=>{
+    if(!activeRegions.has(p.region?.id||'other')) return false;
+    if(activeFilters.priority!=='all' && p.priority!==activeFilters.priority && !(activeFilters.priority==='private'&&p.inspectionType==='private')) return false;
+    if(activeFilters.date!=='all' && p.inspectionType==='public' && !(p.inspections||[]).some(i=>i.date===activeFilters.date)) return false;
     return true;
   });
-}
-
-function renderProperties() {
-  const filtered = getFiltered();
-  const sorted = [...filtered].sort((a,b)=>{
-    const ta=a.inspections?.[0]?a.inspections[0].date+a.inspections[0].startTime:'9999';
-    const tb=b.inspections?.[0]?b.inspections[0].date+b.inspections[0].startTime:'9999';
-    return ta.localeCompare(tb);
-  });
-
-  // Conflicts
-  const conflicted = new Set();
-  for (let i=0;i<sorted.length;i++) for (let j=i+1;j<sorted.length;j++) {
-    (sorted[i].inspections||[]).forEach(ia=>(sorted[j].inspections||[]).forEach(ib=>{
-      if(ia.date===ib.date&&t2m(ia.startTime)<t2m(ib.endTime)&&t2m(ia.endTime)>t2m(ib.startTime)){
-        conflicted.add(sorted[i].id);conflicted.add(sorted[j].id);
-      }
-    }));
-  }
-
-  const cb = document.getElementById('conflictBanner');
-  cb.style.display = conflicted.size ? 'flex' : 'none';
-  if (conflicted.size) cb.innerHTML = `<span>⚠️</span><span><b>检测到 ${conflicted.size} 个时间冲突</b> — 行程生成时将自动重排</span>`;
-
   const grid = document.getElementById('propGrid');
-  if (!sorted.length) {
-    grid.innerHTML = `<div class="empty"><div class="ico">🔍</div><h3>暂无房源</h3><p>使用 Chrome 插件抓取房源，或点击右上角手动添加</p></div>`;
-    return;
-  }
-
-  grid.innerHTML = sorted.map((p,idx) => renderPropCard(p, conflicted, sorted, idx)).join('');
-  updateNavBadges();
-}
-
-function renderPropCard(p, conflicted, sorted, idx) {
-  const tIco = {house:'🏠',apartment:'🏢',townhouse:'🏘️',unit:'🏬',land:'🌿'}[p.type]||'🏡';
-  const insHtml = (p.inspections||[]).map(i=>{
-    const d=new Date(i.date+'T00:00:00').toLocaleDateString('zh-CN',{month:'short',day:'numeric',weekday:'short'});
-    return `<span class="tag time">🕐 ${d} ${i.startTime}–${i.endTime}</span>`;
-  }).join('');
-
-  const parking = hasParking(p.suburb);
-  const myDates = new Set((p.inspections||[]).map(i=>i.date));
-  const sameDayOthers = sorted.filter(x=>x.id!==p.id&&(x.inspections||[]).some(i=>myDates.has(i.date)));
-  const crossBridge = sameDayOthers.some(x=>isCrossBridge(p.postcode,x.postcode));
-
-  const ratingHtml = [1,2,3,4,5].map(n=>`<span class="star ${(p.rating||0)>=n?'active':''}" onclick="setRating('${p.id}',${n})">★</span>`).join('');
-
-  // Checklist items
-  const checks = ['采光好','户型方正','装修新','地段好','学区房','安静','近火车站','近商圈'];
-  const checkHtml = checks.map(c=>`
-    <label class="check-item">
-      <input type="checkbox" ${(p.checklist||[]).includes(c)?'checked':''} onchange="toggleCheck('${p.id}','${c}',this)">
-      ${c}
-    </label>`).join('');
-
-  return `
-  <div class="prop-card prio-${p.priority||'none'}" id="card-${p.id}" style="animation-delay:${idx*0.04}s">
-    <div class="prop-main">
-      <div class="prop-body">
-        <div class="prop-title">${p.address}</div>
-        <div class="prop-sub">${p.suburb}, NSW ${p.postcode} · ${p.price||'POA'} · ${p.bedrooms||0}🛏 ${p.bathrooms||0}🚿 ${p.parking||0}🚗</div>
-        <div class="prop-tags">
-          ${insHtml||`<span class="tag no-time">⚠️ 需预约</span>`}
-          <span class="tag region" style="background:${hexA(p.region?.color||'#9CA3AF',.12)};color:${p.region?.color||'#9CA3AF'}">${p.region?.name||'其他'}</span>
-          <span class="tag type">${tIco} ${p.type||''}</span>
-          ${conflicted.has(p.id)?'<span class="tag no-time">⚠️ 时间冲突</span>':''}
-          ${p.source?`<span class="tag synced">🔌 ${p.source}</span>`:''}
-        </div>
-      </div>
-      <div class="prop-actions-col">
-        <div class="icon-btn ${p.priority==='star'?'on-star':''}" title="⭐ 重点" onclick="setPrio('${p.id}','star')">⭐</div>
-        <div class="icon-btn ${p.priority==='eye'?'on-eye':''}" title="👀 次要" onclick="setPrio('${p.id}','eye')">👀</div>
-        <div class="icon-btn" title="✏️ 编辑房源" onclick="openEditModal('${p.id}')">✏️</div>
-        <div class="icon-btn" title="删除" onclick="deleteProp('${p.id}')">✕</div>
-      </div>
-    </div>
-
-    ${p._needsUpdate?`<div style="background:var(--orange-l);border-radius:8px;padding:9px 13px;font-size:12px;color:var(--orange);margin-top:10px;display:flex;align-items:center;gap:8px;cursor:pointer" onclick="openEditModal('${p.id}')">✏️ <b>需要补充详情</b> — 请点击填写门牌地址、卧室数、看房时间等</div>`:''}
-    ${parking?`<div class="parking-alert">🅿️ <b>泊车预警：</b>${p.suburb} 车位紧张，建议提前 8 分钟到达。</div>`:''}
-    ${crossBridge?`<div class="bridge-warn">🌉 <b>跨桥提示：</b>此房源与当日其他房源跨越悉尼海港，已加入 +15 分钟拥堵缓冲。</div>`:''}
-
-    ${p.inspectionType==='private'?`
-    <div class="anchor-row" style="margin-top:12px;padding-top:12px;border-top:1px solid var(--c10)">
-      <span style="font-size:11px;font-weight:700;color:var(--c60)">⚓ 预约时间</span>
-      <input type="date" class="t-input" id="ad-${p.id}" value="${p.inspections?.[0]?.date||''}">
-      <input type="time" class="t-input" id="as-${p.id}" value="${p.inspections?.[0]?.startTime||'10:00'}">
-      <span style="font-size:12px;color:var(--c60)">至</span>
-      <input type="time" class="t-input" id="ae-${p.id}" value="${p.inspections?.[0]?.endTime||'10:30'}">
-      <button class="btn primary" style="padding:7px 12px;font-size:11px" onclick="lockAnchor('${p.id}')">⚓ 锁定</button>
-      ${p.inspections?.[0]?.date?`<span class="locked-badge">✅ 已锁定</span>`:''}
-    </div>`:''}
-
-    <!-- Notes Panel -->
-    <div class="notes-panel">
-      <div class="notes-tabs">
-        <button class="ntab active" onclick="switchNoteTab('${p.id}','first',this)">第一印象</button>
-        <button class="ntab" onclick="switchNoteTab('${p.id}','detail',this)">详细记录</button>
-        <button class="ntab" onclick="switchNoteTab('${p.id}','followup',this)">跟进事项</button>
-      </div>
-
-      <!-- Rating -->
-      <div class="rating-row">
-        <span class="rating-label">综合评分</span>
-        <div class="stars">${ratingHtml}</div>
-        <span style="font-size:12px;color:var(--c60);margin-left:4px">${p.rating?p.rating+'/5':'-'}</span>
-      </div>
-
-      <!-- Tab: First Impression -->
-      <div id="ntab-first-${p.id}">
-        <textarea class="note-area" id="note-first-${p.id}" placeholder="第一印象：外立面、采光、周边氛围、停车情况...&#10;&#10;Inspection 进去之前就可以开始记录">${p.noteFirst||''}</textarea>
-        <div class="note-save-row"><button class="btn primary" style="padding:7px 14px;font-size:12px" onclick="saveNote('${p.id}','first')">保存</button></div>
-      </div>
-
-      <!-- Tab: Detail -->
-      <div id="ntab-detail-${p.id}" style="display:none">
-        <div class="checklist">${checkHtml}</div>
-        <textarea class="note-area" id="note-detail-${p.id}" placeholder="详细记录：格局、装修状态、储物空间、朝向、噪音、邻居...&#10;&#10;数据点越多，对比越清晰">${p.noteDetail||''}</textarea>
-        <div class="note-save-row"><button class="btn primary" style="padding:7px 14px;font-size:12px" onclick="saveNote('${p.id}','detail')">保存</button></div>
-      </div>
-
-      <!-- Tab: Follow-up -->
-      <div id="ntab-followup-${p.id}" style="display:none">
-        <textarea class="note-area" id="note-followup-${p.id}" placeholder="跟进事项：&#10;• 向中介确认 strata levy&#10;• 查 council rates&#10;• Building & pest inspection&#10;• 确认 settlement 日期">${p.noteFollowup||''}</textarea>
-        <div class="note-save-row"><button class="btn primary" style="padding:7px 14px;font-size:12px" onclick="saveNote('${p.id}','followup')">保存</button></div>
-      </div>
-    </div>
-  </div>`;
-}
-
-// ══════════════════════════════════════════════════════════
-// NOTES PAGE
-// ══════════════════════════════════════════════════════════
-function renderNotes() {
-  const withActivity = properties.filter(p=>p.rating>0||p.noteFirst||p.noteDetail||p.noteFollowup);
-  const grid = document.getElementById('notesGrid');
-  document.getElementById('navBadgeNotes').textContent = withActivity.length;
-
-  if (!withActivity.length) {
-    grid.innerHTML = `<div class="empty"><div class="ico">📝</div><h3>暂无 Inspection Notes</h3><p>在房源卡片中填写第一印象、评分和跟进事项后，会自动汇总到这里</p></div>`;
-    return;
-  }
-
-  const sorted = [...withActivity].sort((a,b)=>(b.rating||0)-(a.rating||0));
-  grid.innerHTML = sorted.map(p=>`
-    <div class="prop-card prio-${p.priority||'none'}">
+  grid.innerHTML = filtered.map(p=>`
+    <div class="prop-card prio-${p.priority||'none'}" id="card-${p.id}">
       <div class="prop-main">
         <div class="prop-body">
           <div class="prop-title">${p.address}</div>
           <div class="prop-sub">${p.suburb}, NSW ${p.postcode} · ${p.price||'POA'}</div>
-          <div style="display:flex;align-items:center;gap:10px;margin-top:8px">
-            <div class="stars" style="font-size:16px">
-              ${[1,2,3,4,5].map(n=>`<span class="star ${(p.rating||0)>=n?'active':''}" style="cursor:default">★</span>`).join('')}
-            </div>
-            <span style="font-size:12px;color:var(--c60)">${p.rating?p.rating+' / 5 星':'未评分'}</span>
+          <div class="prop-tags">
+            ${(p.inspections||[]).map(i=>`<span class="tag time">🕐 ${i.date} ${i.startTime}–${i.endTime}</span>`).join('') || '<span class="tag no-time">⚠️ 需预约</span>'}
+            <span class="tag region" style="background:${p.region?.color}22;color:${p.region?.color}">${p.region?.name||'其他'}</span>
           </div>
         </div>
-        <button class="btn outline" onclick="showPage('properties',document.querySelectorAll('.nav-btn')[0]);scrollToCard('${p.id}')" style="padding:7px 12px;font-size:12px">查看详情</button>
-      </div>
-      ${p.noteFirst?`<div class="tl-note" style="margin-top:10px"><b>第一印象：</b>${p.noteFirst.substring(0,120)}${p.noteFirst.length>120?'…':''}</div>`:''}
-      ${(p.checklist||[]).length?`<div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:5px">${p.checklist.map(c=>`<span class="tag type">✓ ${c}</span>`).join('')}</div>`:''}
-      ${p.noteFollowup?`<div class="tl-note" style="margin-top:8px;background:var(--orange-l)"><b>跟进：</b>${p.noteFollowup.substring(0,100)}${p.noteFollowup.length>100?'…':''}</div>`:''}
-    </div>`).join('');
-}
-
-function scrollToCard(id) {
-  setTimeout(()=>{
-    const el = document.getElementById('card-'+id);
-    if (el) el.scrollIntoView({ behavior:'smooth', block:'start' });
-  }, 100);
-}
-
-// ══════════════════════════════════════════════════════════
-// NOTE ACTIONS
-// ══════════════════════════════════════════════════════════
-function switchNoteTab(propId, tab, btn) {
-  ['first','detail','followup'].forEach(t=>{
-    const el=document.getElementById(`ntab-${t}-${propId}`);
-    if(el) el.style.display = t===tab?'block':'none';
-  });
-  btn.closest('.notes-tabs').querySelectorAll('.ntab').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-}
-
-function saveNote(id, type) {
-  const p = properties.find(x=>x.id===id);
-  if (!p) return;
-  const val = document.getElementById(`note-${type}-${id}`)?.value||'';
-  if (type==='first') p.noteFirst = val;
-  if (type==='detail') p.noteDetail = val;
-  if (type==='followup') p.noteFollowup = val;
-  p.lastNoted = new Date().toISOString();
-  saveToStorage();
-  renderNotes();
-  showToast('✅ 笔记已保存','ok');
-}
-
-function setRating(id, rating) {
-  const p = properties.find(x=>x.id===id);
-  if (!p) return;
-  p.rating = p.rating === rating ? 0 : rating; // toggle off
-  saveToStorage();
-  renderProperties();
-}
-
-function toggleCheck(id, item, el) {
-  const p = properties.find(x=>x.id===id);
-  if (!p) return;
-  if (!p.checklist) p.checklist = [];
-  if (el.checked) { if (!p.checklist.includes(item)) p.checklist.push(item); }
-  else { p.checklist = p.checklist.filter(c=>c!==item); }
-  saveToStorage();
-}
-
-// ══════════════════════════════════════════════════════════
-// PROPERTY ACTIONS
-// ══════════════════════════════════════════════════════════
-function setPrio(id, type) {
-  const p=properties.find(x=>x.id===id);
-  if(p){ p.priority=p.priority===type?'none':type; saveToStorage(); renderProperties(); }
-}
-
-function deleteProp(id) {
-  const card = document.getElementById('card-' + id);
-  if (!card) return;
-  if (card.querySelector('.delete-confirm')) {
-    properties = properties.filter(x => x.id !== id);
-    saveToStorage(); refreshAll(); showToast('已移除', 'inf');
-    return;
-  }
-  const banner = document.createElement('div');
-  banner.className = 'delete-confirm';
-  banner.style.cssText = 'background:var(--red-l);border-radius:8px;padding:9px 13px;margin-top:10px;font-size:12px;color:var(--red);display:flex;align-items:center;gap:10px';
-  banner.innerHTML = '<span style="flex:1">确认移除这个房源？</span>'
-    + '<button class="btn danger" style="padding:5px 12px;font-size:12px" onclick="deletePropConfirm(\''+id+'\')">确认删除</button>'
-    + '<button class="btn outline" style="padding:5px 12px;font-size:12px" onclick="this.closest(\'.delete-confirm\').remove()">取消</button>';
-  card.appendChild(banner);
-  setTimeout(() => { try { banner.remove(); } catch(e){} }, 5000);
-}
-function deletePropConfirm(id) {
-  properties = properties.filter(x => x.id !== id);
-  saveToStorage(); refreshAll(); showToast('已移除', 'inf');
-}
-
-function lockAnchor(id) {
-  const p=properties.find(x=>x.id===id);
-  const date=document.getElementById(`ad-${id}`)?.value;
-  const start=document.getElementById(`as-${id}`)?.value;
-  const end=document.getElementById(`ae-${id}`)?.value;
-  if(!date||!start) return showToast('请先填写日期和时间','err');
-  p.inspections=[{date,startTime:start,endTime:end||m2t(t2m(start)+30)}];
-  p.priority='star';
-  saveToStorage(); renderProperties();
-  showToast(`⚓ ${p.address} 已锁定为硬性锚点`,'ok');
-}
-
-// ══════════════════════════════════════════════════════════
-// ADD PROPERTY
-// ══════════════════════════════════════════════════════════
-function openImportModal() { document.getElementById('importModal').classList.add('open'); }
-function openModal(id) { document.getElementById(id).classList.add('open'); }
-function closeModal(id) { document.getElementById(id).classList.remove('open'); }
-
-function addManualProperty() {
-  const address = document.getElementById('manualAddress').value.trim();
-  const suburb  = document.getElementById('manualSuburb').value.trim();
-  const postcode= document.getElementById('manualPostcode').value.trim();
-  if (!address || !suburb) return showToast('请填写地址和 Suburb','err');
-
-  const inspType = document.getElementById('manualInspType').value;
-  const date  = document.getElementById('manualDate').value;
-  const start = document.getElementById('manualStart').value;
-  const end   = document.getElementById('manualEnd').value;
-  const inspections = (inspType==='public' && date && start)
-    ? [{date, startTime:start, endTime:end||m2t(t2m(start)+30)}]
-    : [];
-
-  const id = 'p_' + Date.now();
-  const prop = {
-    id, url: document.getElementById('manualUrl').value.trim() || '#',
-    address, suburb, postcode, state:'NSW',
-    type: document.getElementById('manualType').value,
-    price: document.getElementById('manualPrice').value.trim()||'POA',
-    bedrooms:0, bathrooms:0, parking:0,
-    inspectionType: inspType, inspections,
-    priority:'none', notes:'',
-    region: detectRegion(postcode),
-    source: 'manual',
-    addedAt: new Date().toISOString()
-  };
-
-  properties.push(prop);
-  saveToStorage(); refreshAll();
-  closeModal('importModal');
-  showToast(`✅ 已添加：${address}, ${suburb}`,'ok');
-
-  // Clear form
-  ['manualUrl','manualAddress','manualSuburb','manualPostcode','manualPrice','manualDate'].forEach(id=>{
-    document.getElementById(id).value='';
-  });
-}
-
-// ══════════════════════════════════════════════════════════
-// ITINERARY GENERATION
-// ══════════════════════════════════════════════════════════
-async function generateItinerary() {
-  const eligible = properties.filter(p=>(p.inspections||[]).length&&p.inspections[0].date);
-  if(!eligible.length) return showToast('没有可排程的房源','err');
-
-  document.getElementById('genBtn').disabled=true;
-  showLoading('AI 正在计算悉尼最优路线...');
-  transportMode = document.getElementById('transportMode').value;
-
-  try {
-    const payload = eligible.map(p=>({
-      id:p.id, address:`${p.address}, ${p.suburb} NSW ${p.postcode}`,
-      suburb:p.suburb, postcode:p.postcode, region:p.region?.name,
-      priority:p.priority, inspectionType:p.inspectionType, inspections:p.inspections,
-      isAnchor:p.inspectionType==='private'||p.priority==='star',
-      parkingTight:hasParking(p.suburb), isNorthShore:isNorth(p.postcode)
-    }));
-
-    const prompt=`You are an expert Sydney real estate inspection route planner. Transport: ${transportMode}. Date: ${new Date().toISOString().split('T')[0]}.
-
-Properties:
-${JSON.stringify(payload,null,2)}
-
-SYDNEY-SPECIFIC RULES (strictly enforce):
-1. CROSS-BRIDGE: When consecutive stops have different isNorthShore, insert bridge_crossing event + 15min buffer.
-2. PARKING: parkingTight=true → add 8min to durationMin, set parkingBuffer=8.
-3. ANCHORS: isAnchor=true → never change startTime.
-4. STAR = keep exact open home window. EYE = can trim to 10min.
-5. LUNCH: gap >40min between 12:00–13:30 → insert lunch event.
-6. Cluster nearby suburbs. Travel times: inner 8–15min, cross-suburb 15–25min, cross-region 25–40min.
-
-Return ONLY a valid JSON array:
-[{"date":"YYYY-MM-DD","time":"HH:MM","endTime":"HH:MM","eventType":"inspection|transit|lunch|bridge_crossing","itemType":"star|eye|private|other|transit|lunch|bridge","propertyId":"id or null","address":"full","suburb":"","region":"","durationMin":0,"travelFromPrevMin":0,"crossesBridge":false,"parkingBuffer":0,"notes":""}]`;
-
-    const txt = await callAI(prompt);
-    const m=txt.replace(/```json|```/g,'').match(/\[[\s\S]*\]/);
-    if(!m) throw new Error('no array');
-    const items=JSON.parse(m[0]);
-    renderItinerary(items);
-    document.getElementById('navBadgeItin').textContent=items.filter(i=>i.eventType==='inspection').length;
-    showToast('🗺️ 作战地图已生成！','ok');
-  } catch(e){
-    console.error(e); showToast('行程生成失败，请重试','err');
-  } finally {
-    hideLoading(); document.getElementById('genBtn').disabled=false;
-  }
-}
-
-function renderItinerary(items) {
-  document.getElementById('generateCta').style.display='none';
-  document.getElementById('itineraryOutput').style.display='block';
-
-  const byDate={};
-  items.forEach(it=>{if(!byDate[it.date])byDate[it.date]=[];byDate[it.date].push(it);});
-
-  let html='';
-  Object.entries(byDate).sort().forEach(([date,dayItems])=>{
-    const dlbl=new Date(date+'T00:00:00').toLocaleDateString('zh-CN',{year:'numeric',month:'long',day:'numeric',weekday:'long'});
-    const cnt=dayItems.filter(i=>i.eventType==='inspection').length;
-    html+=`<div style="margin-bottom:30px">
-      <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px">
-        <div style="background:var(--charcoal);color:#fff;padding:7px 16px;border-radius:20px;font-size:12px;font-weight:700;white-space:nowrap">${dlbl}</div>
-        <div style="height:1px;flex:1;background:var(--c10)"></div>
-        <div style="font-size:11px;color:var(--c60)">${cnt} 处看房</div>
-      </div>
-      <div class="tl-wrap">${dayItems.map((it,i)=>renderTL(it,i)).join('')}</div>
-    </div>`;
-  });
-  document.getElementById('timelineWrap').innerHTML=html;
-
-  const allInsp=items.filter(i=>i.eventType==='inspection');
-  const bridges=items.filter(i=>i.crossesBridge||i.eventType==='bridge_crossing').length;
-  const totalTravel=items.reduce((s,i)=>s+(i.travelFromPrevMin||0),0);
-  const totalTime=items.reduce((s,i)=>s+(i.durationMin||0)+(i.travelFromPrevMin||0),0);
-  document.getElementById('summaryBar').innerHTML=`
-  <div class="summary-bar">
-    <div><div class="sum-val">${allInsp.length}</div><div class="sum-lbl">看房房源</div></div>
-    <div><div class="sum-val">${items.filter(i=>i.itemType==='star').length}</div><div class="sum-lbl">⭐ 重点锚点</div></div>
-    <div><div class="sum-val">${totalTravel}min</div><div class="sum-lbl">总通勤</div></div>
-    <div><div class="sum-val">${bridges}</div><div class="sum-lbl">🌉 跨桥次数</div></div>
-    <div><div class="sum-val">${(totalTime/60).toFixed(1)}h</div><div class="sum-lbl">预计总耗时</div></div>
-  </div>`;
-}
-
-function renderTL(it,idx) {
-  const delay=Math.min(idx*.04,.4)+'s';
-  if(it.eventType==='transit')
-    return `<div class="tl-item" style="animation-delay:${delay}"><div class="tl-dot" style="background:rgba(28,28,30,.2)"></div>
-      <div class="tl-card c-transit"><span style="font-size:12px;color:var(--c60)">${transportMode==='driving'?'🚗':'🚌'} ${it.notes||`前往下一站 · 约 ${it.travelFromPrevMin} 分钟`}</span></div></div>`;
-  if(it.eventType==='bridge_crossing'||it.itemType==='bridge')
-    return `<div class="tl-item" style="animation-delay:${delay}"><div class="tl-dot" style="background:var(--red)"></div>
-      <div class="tl-card c-bridge"><b style="color:var(--red)">🌉 ⚠️ 跨桥/隧道 · +15 分钟拥堵缓冲</b><div style="font-size:11px;color:var(--c60);margin-top:4px">${it.notes||'悉尼大桥 / 港湾隧道'}</div></div></div>`;
-  if(it.eventType==='lunch')
-    return `<div class="tl-item" style="animation-delay:${delay}"><div class="tl-dot" style="background:var(--gold)"></div>
-      <div class="tl-card c-lunch"><b style="color:var(--gold-d)">☕ ${it.time} 建议午餐 / 休息</b><div style="font-size:11px;color:var(--c60);margin-top:4px">${it.notes||'空档超过 40 分钟，建议就近用餐'}</div></div></div>`;
-
-  const dotCol={star:'var(--gold)',eye:'var(--teal)',private:'var(--orange)',other:'var(--blue)'}[it.itemType]||'var(--blue)';
-  const cardCls={star:'c-star',eye:'c-eye',private:'c-private',other:'c-other'}[it.itemType]||'c-other';
-  const bdgCls={star:'star',eye:'eye',private:'private',other:'other'}[it.itemType]||'other';
-  const bdgLbl={star:'⭐ 重点锚点',eye:'👀 路过看看',private:'🔒 预约锚点',other:'📋 普通'}[it.itemType]||'📋';
-
-  // Show inspection notes if available
-  const p=properties.find(x=>x.id===it.propertyId);
-  const noteHtml=p?.noteFirst?`<div class="tl-note">📝 ${p.noteFirst.substring(0,80)}${p.noteFirst.length>80?'…':''}</div>`:'';
-
-  return `<div class="tl-item" style="animation-delay:${delay}">
-    <div class="tl-dot" style="background:${dotCol}"></div>
-    <div class="tl-card ${cardCls}">
-      <div class="tl-time-row"><span class="tl-time">${it.time} – ${it.endTime}</span><span class="tl-badge ${bdgCls}">${bdgLbl}</span></div>
-      <div class="tl-addr">${it.address}</div>
-      <div class="tl-meta">
-        <span>⏱ 停留 ${it.durationMin} 分钟</span>
-        ${it.travelFromPrevMin>0?`<span>🚗 通勤 ${it.travelFromPrevMin} 分钟</span>`:''}
-        <span>📍 ${it.region}</span>
-        ${it.notes?`<span>💬 ${it.notes}</span>`:''}
-      </div>
-      ${it.parkingBuffer>0?`<div class="tl-alert parking">🅿️ 含 ${it.parkingBuffer} 分钟停车缓冲</div>`:''}
-      ${it.crossesBridge?`<div class="tl-alert bridge">🌉 含跨桥缓冲 +15min</div>`:''}
-      ${noteHtml}
-    </div>
-  </div>`;
-}
-
-
-// ══════════════════════════════════════════════════════════
-// REGION PANEL
-// ══════════════════════════════════════════════════════════
-let activeRegions = new Set(REGIONS.map(r => r.id)); // all active by default
-
-function renderRegionPanel() {
-  const panel = document.getElementById('regionPanel');
-  if (!panel) return;
-
-  // Count properties per region
-  const counts = {};
-  REGIONS.forEach(r => counts[r.id] = 0);
-  properties.forEach(p => {
-    const rid = p.region?.id || 'other';
-    if (counts[rid] !== undefined) counts[rid]++;
-    else counts['other'] = (counts['other'] || 0) + 1;
-  });
-
-  // Only show regions that have properties OR are active
-  const relevantRegions = REGIONS.filter(r => counts[r.id] > 0 || r.id === 'other');
-
-  if (!properties.length) { panel.innerHTML = ''; return; }
-
-  panel.innerHTML = `
-    <div class="region-panel">
-      <div class="region-panel-header">
-        <span class="region-panel-title">📍 按区域筛选（悉尼大桥 N/S · 帕拉马塔河 E/W）</span>
-        <div class="region-panel-actions">
-          <button class="region-mini-btn" onclick="toggleAllRegions(true)">全选</button>
-          <button class="region-mini-btn" onclick="toggleAllRegions(false)">清空</button>
+        <div class="prop-actions-col">
+          <div class="icon-btn ${p.priority==='star'?'on-star':''}" onclick="setPrio('${p.id}','star')">⭐</div>
+          <div class="icon-btn" onclick="openEditModal('${p.id}')">✏️</div>
+          <div class="icon-btn" onclick="deleteProp('${p.id}')">✕</div>
         </div>
       </div>
-      <div class="region-toggle-grid">
-        ${relevantRegions.map(r => {
-          const isActive = activeRegions.has(r.id);
-          const count = counts[r.id] || 0;
-          const bg = isActive ? r.color : 'var(--cream)';
-          const textColor = isActive ? '#fff' : 'var(--charcoal)';
-          return `<div class="region-toggle ${isActive ? 'active' : ''}"
-            style="${isActive ? `background:${r.color};border-color:${r.color}` : ''}"
-            onclick="toggleRegion('${r.id}', this)" data-rid="${r.id}" title="${r.desc || ''}">
-            <div class="region-toggle-dot" style="background:${isActive ? 'rgba(255,255,255,0.7)' : r.color}"></div>
-            <div class="region-toggle-name" style="color:${textColor}">
-              ${r.name}
-              <span class="region-toggle-en">${r.nameEn || ''}</span>
-            </div>
-            <div class="region-toggle-count">${count}</div>
-          </div>`;
-        }).join('')}
-      </div>
-    </div>`;
+      ${hasParking(p.suburb)?`<div class="parking-alert">🅿️ <b>泊车预警：</b>${p.suburb} 车位紧张，建议提前 8 分钟到达。</div>`:''}
+    </div>
+  `).join('');
 }
+function setPrio(id, type) { const p=properties.find(x=>x.id===id); if(p){ p.priority=p.priority===type?'none':type; saveToStorage(); renderProperties(); } }
+function deleteProp(id) { properties = properties.filter(x=>x.id!==id); saveToStorage(); refreshAll(); }
 
-function toggleRegion(id, el) {
-  if (activeRegions.has(id)) {
-    if (activeRegions.size === 1) return; // keep at least one
-    activeRegions.delete(id);
-  } else {
-    activeRegions.add(id);
-  }
-  renderRegionPanel();
-  renderProperties();
-}
-
-function toggleAllRegions(on) {
-  activeRegions = on ? new Set(REGIONS.map(r => r.id)) : new Set([REGIONS[REGIONS.length-1].id]);
-  renderRegionPanel();
-  renderProperties();
-}
-
-// ══════════════════════════════════════════════════════════
-// URL BATCH IMPORT
-// ══════════════════════════════════════════════════════════
-function switchImportTab(tab) {
-  document.getElementById('importPane-url').style.display    = tab === 'url'    ? 'block' : 'none';
-  document.getElementById('importPane-manual').style.display = tab === 'manual' ? 'block' : 'none';
-  document.getElementById('importTab-url').classList.toggle('active',    tab === 'url');
-  document.getElementById('importTab-manual').classList.toggle('active', tab === 'manual');
-  const btn = document.getElementById('importModalBtnLabel');
-  if (btn) btn.textContent = tab === 'url' ? '🔍 AI 抓取' : '✅ 添加房源';
-}
-
-function handleImportSubmit() {
-  const urlPane = document.getElementById('importPane-url');
-  const manualPane = document.getElementById('importPane-manual');
-  if (urlPane && urlPane.style.display !== 'none') {
-    fetchURLBatch();
-  } else {
-    addManualProperty();
-  }
-}
-
-// ── Parse Domain/REA URL — extract all available metadata ──────
-function parsePropertyURL(url) {
-  try {
-    const u = new URL(url);
-    const host = u.hostname.replace('www.','');
-    const path = u.pathname.toLowerCase();
-
-    // Normalise type aliases → canonical values
-    const TYPE_MAP = {
-      'house':'house','semi-detached':'house','terrace':'house','villa':'house',
-      'apartment':'apartment','unit':'apartment','flat':'apartment','studio':'apartment',
-      'townhouse':'townhouse','duplex':'duplex','block-of-units':'block of units',
-      'acreage':'acreage','rural':'acreage','land':'land','retire':'retirement',
-      'new-home':'house','new-apartments':'apartment'
-    };
-
-    // Domain: /property-{type}-{state}-{suburb}-{postcode}-{id}
-    //    e.g. /property-house-nsw-rose+bay-2029-2019123456
-    // REA:    /property/{type}-{state}-{suburb}-{postcode}-{id}
-    //    e.g. /property/house-nsw-rose-bay-2029-130000001
-    const re = /property[-/]([a-z][a-z-]*)[-/]?(?:new[-/])?(?:nsw|vic|qld|wa|sa|act|nt|tas)[-/]([a-z][a-z+%-]*)[-/](\d{4})[-/](\d{5,})/;
-    const m = path.match(re);
-
-    if (m) {
-      const rawType  = m[1];
-      const rawSuburb = decodeURIComponent(m[2]).replace(/[+]/g,' ');
-      const postcode  = m[3];
-      const listingId = m[4];
-
-      // Suburb: split on '-' or '+', capitalise each word
-      const suburb = rawSuburb.split(/[-\s]+/)
-        .map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
-
-      // Type: map aliases, fall back to raw value
-      const type = TYPE_MAP[rawType] || rawType.replace(/-/g,' ');
-
-      // Street number hint from listing ID (not reliable but useful)
-      return { type, suburb, postcode, listingId, source: host, ok: true };
-    }
-
-    // Fallback: try partial matches — at least get postcode
-    const pcMatch = path.match(/(\d{4})/);
-    const suburbGuess = path.match(/(?:nsw|vic|qld|wa|sa)[-/]([a-z-]+)/);
-    const suburb = suburbGuess
-      ? suburbGuess[1].split('-').map(w=>w.charAt(0).toUpperCase()+w.slice(1)).join(' ')
-      : '';
-    return { type:'house', suburb, postcode: pcMatch?.[1]||'', source: host, ok: !!suburb };
-  } catch(e) {
-    return { ok: false, source:'', type:'house', suburb:'', postcode:'' };
-  }
-}
-
-// ── Scrape + parse a property URL in ONE built-in Anthropic call ─
-// Sandbox rules: only api.anthropic.com is reachable, and ONLY without
-// custom auth headers (the sandbox injects its own auth automatically).
-// Strategy: single call with web_search tool → fetch + extract JSON in one shot.
-// User's API key is NOT used here (only needed for itinerary generation).
-// ── Scrape a property listing using built-in web_search ──────────
-// web_search searches Google — so we build a targeted search query
-// from the URL slug (listing ID + suburb) to reliably find the listing.
-// No user API key needed; sandbox injects auth for api.anthropic.com.
-async function scrapePropertyURL(url, today) {
-  showLoading('🔍 正在搜索房源信息...');
-
-  // Extract listing ID and suburb from URL for a precise search query
-  // Domain:  /property-house-nsw-mosman-2088-2019654321
-  // REA:     /property/house-nsw-mosman-2088-150485380
-  const slugMatch = url.match(/(?:nsw|vic|qld|wa|sa|act)-([a-z+%-]+)-\d{4}-(\d{5,})/i);
-  const listingId = slugMatch ? slugMatch[2] : '';
-  const rawSuburb = slugMatch ? decodeURIComponent(slugMatch[1]).replace(/[+]/g,' ') : '';
-  const host = url.includes('domain.com.au') ? 'domain.com.au' : 'realestate.com.au';
-
-  // Build search query: listing ID is unique and will find the exact listing
-  const searchQuery = listingId
-    ? `site:${host} ${listingId}`
-    : `${host} ${rawSuburb} property listing ${url.split('/').pop()}`;
-
-  console.log('Search query:', searchQuery);
-
-  const JSON_SCHEMA = '{"address":"full street address e.g. 45 Bardwell Road","suburb":"suburb name","postcode":"4-digit NSW postcode","state":"NSW","type":"house|apartment|townhouse|unit|duplex|block of units|land|acreage","bedrooms":3,"bathrooms":2,"parking":1,"landSize":"sqm as string or null","price":"price text e.g. $1,250,000 or Auction or Contact Agent","inspectionType":"public or private","inspections":[{"date":"YYYY-MM-DD","startTime":"HH:MM","endTime":"HH:MM"}],"agent":"agent or agency name","source":"domain.com.au or realestate.com.au"}';
-
-  const res = await fetch('https://api.anthropic.com/v1/messages', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      model: 'claude-haiku-4-5-20251001',
-      max_tokens: 1024,
-      tools: [{ type: 'web_search_20250305', name: 'web_search' }],
-      system: `You are a real estate data extractor. Search for the property listing and extract its details. Return ONLY a JSON object — no explanation, no markdown fences, just raw JSON.
-
-Schema: ${JSON_SCHEMA}
-
-Extraction rules:
-- address: include street number, e.g. "12 Ocean Street" not just "Ocean Street"
-- type: detect from listing title — house/apartment/unit/townhouse/duplex/block of units/land/acreage
-- bedrooms/bathrooms/parking: integers (0 if not shown)
-- landSize: land area in sqm as a string, null for apartments/units
-- inspections: ONLY open home times with date >= ${today}. Use format YYYY-MM-DD and HH:MM. Empty [] if none.
-- price: exact text shown, "Contact Agent" if undisclosed
-- If a field is genuinely unknown, use null or 0 — never fabricate`,
-      messages: [{
-        role: 'user',
-        content: `Search for this property listing and extract all details:
-${searchQuery}
-
-Listing URL: ${url}`
-      }]
-    })
-  });
-
-  if (!res.ok) {
-    const errText = await res.text().catch(() => '');
-    throw new Error(`API ${res.status}: ${errText.substring(0,120)}`);
-  }
-
-  const data = await res.json();
-  if (data.error) throw new Error(data.error.message);
-
-  const text = (data.content || [])
-    .filter(b => b.type === 'text')
-    .map(b => b.text)
-    .join('');
-
-  console.log('Scrape result:', text.substring(0, 300));
-  return text;
-}
-
-
-async function fetchURLBatch() {
-  const raw = document.getElementById('urlBatchInput')?.value.trim();
-  if (!raw) return showToast('请先粘贴房源链接', 'err');
-
-  const urls = raw.split(/\n/).map(u => u.trim()).filter(u => u.startsWith('http') && u.length > 10);
-  if (!urls.length) return showToast('未检测到有效链接（需以 http 开头）', 'err');
-
-  const aiCfg = getActiveAIConfig();
-  if (!aiCfg.key) {
-    showToast('请先在 ⚙️ 设置 中配置 AI API Key', 'err');
-    showPage('settings', document.querySelectorAll('.nav-btn')[3]);
-    return;
-  }
-
-  closeModal('importModal');
-  let added = 0, failed = 0;
-  const today = new Date().toISOString().split('T')[0];
-
-  for (let i = 0; i < urls.length; i++) {
-    const url = urls[i];
-    const shortUrl = url.replace(/https?:\/\/(?:www\.)?/,'').substring(0,55);
-
-    if (properties.find(p => p.url === url)) {
-      showToast('已存在，跳过', 'inf'); continue;
-    }
-
-    showLoading(`🔍 正在抓取 ${i+1} / ${urls.length}\n${shortUrl}...`);
-
-    let prop = null;
-
-    try {
-      const txt = await scrapePropertyURL(url, today);
-      const cleaned = txt.replace(/```json|```/g,'').trim();
-      const m = cleaned.match(/\{[\s\S]*\}/);
-      if (m) {
-        const parsed = JSON.parse(m[0]);
-        if (parsed.suburb) {
-          prop = parsed;
-          prop._source = 'ai';
-          prop._needsUpdate = !parsed.address || !parsed.postcode;
-        }
-      }
-    } catch(e) {
-      console.warn('Scrape failed for', url, e.message);
-      showToast(`抓取失败: ${e.message.substring(0,50)}`, 'err');
-    }
-
-    // Fallback to URL parsing if AI failed
-    if (!prop) {
-      const hints = parsePropertyURL(url);
-      prop = {
-        address: '',
-        suburb: hints.suburb || '',
-        postcode: hints.postcode || '',
-        state: 'NSW',
-        type: hints.type || 'house',
-        bedrooms: 0, bathrooms: 0, parking: 0,
-        price: '',
-        inspectionType: 'public',
-        inspections: [],
-        agent: '',
-        source: hints.source || '',
-        _source: 'url-parse',
-        _needsUpdate: true,
-      };
-      failed++;
-    }
-
-    const id = 'p_' + Date.now() + '_' + Math.random().toString(36).substr(2,4);
-    prop.id = id;
-    prop.url = url;
-    prop.region = detectRegion(prop.postcode);
-    prop.priority = 'none';
-    prop.addedAt = new Date().toISOString();
-    prop.inspections = (prop.inspections || []).filter(ins => ins.date && ins.startTime);
-
-    properties.push(prop);
-    added++;
-
-    if (prop._source === 'ai') {
-      const beds = prop.bedrooms ? ` ${prop.bedrooms}🛏` : '';
-      const baths = prop.bathrooms ? ` ${prop.bathrooms}🚿` : '';
-      const ins = prop.inspections.length ? ` · ${prop.inspections.length}个开放日` : '';
-      showToast(`✅ ${prop.address || prop.suburb}${beds}${baths}${ins}`, 'ok');
-    } else {
-      showToast(`📋 ${prop.suburb || shortUrl} · 请点 ✏️ 补充详情`, 'inf');
-    }
-
-    if (i < urls.length - 1) await new Promise(r => setTimeout(r, 800));
-  }
-
-  hideLoading();
-  if (added) {
-    document.getElementById('urlBatchInput').value = '';
-    saveToStorage(); refreshAll();
-
-    // Auto-open edit modal if only 1 URL and it needs updating
-    const newest = properties[properties.length - 1];
-    if (urls.length === 1 && newest._needsUpdate) {
-      setTimeout(() => openEditModal(newest.id), 500);
-    } else {
-      const ok = added - failed;
-      showToast(`🎉 已添加 ${added} 个${ok ? ` · ${ok} 个自动抓取` : ''}${failed ? ` · ${failed} 个需手动补充` : ''}`, 'ok');
-    }
-  }
-}
-
-
-
-async function testAIConfig() {
-  const btn = document.getElementById('testBtn');
-  const status = document.getElementById('aiStatus');
-  btn.disabled = true; btn.textContent = '测试中...';
-  status.textContent = '';
-  try {
-    const result = await callAI('Reply with only: {"ok":true}');
-    if (result.includes('ok') || result.includes('true')) {
-      status.style.color = 'var(--green)'; status.textContent = '✓ 连接正常';
-      showToast('✅ AI 连接测试通过', 'ok');
-    } else { throw new Error('Unexpected: ' + result.substring(0,60)); }
-  } catch(e) {
-    status.style.color = 'var(--red)'; status.textContent = '✗ ' + e.message.substring(0,50);
-    showToast('连接失败: ' + e.message.substring(0,50), 'err');
-  } finally { btn.disabled = false; btn.textContent = '🧪 测试连接'; }
-}
-
-// ══════════════════════════════════════════════════════════
-// AI PROVIDER CONFIG
-// ══════════════════════════════════════════════════════════
-let aiProvider = 'claude';
-
-const AI_CONFIGS = {
-  claude: { name:'Claude', keyPlaceholder:'sk-ant-api03-...', keyLink:'https://console.anthropic.com/settings/keys', keyLinkLabel:'获取 Anthropic API Key',
-    models:[{v:'claude-sonnet-4-20250514',l:'Claude Sonnet 4（推荐）'},{v:'claude-opus-4-5',l:'Claude Opus 4.5'},{v:'claude-haiku-4-5-20251001',l:'Claude Haiku 4.5（快速）'}] },
-  openai: { name:'ChatGPT / OpenAI', keyPlaceholder:'sk-proj-...', keyLink:'https://platform.openai.com/api-keys', keyLinkLabel:'获取 OpenAI API Key',
-    models:[{v:'gpt-4o',l:'GPT-4o（推荐）'},{v:'gpt-4o-mini',l:'GPT-4o mini（经济）'},{v:'o1-mini',l:'o1-mini（推理）'},{v:'gpt-4-turbo',l:'GPT-4 Turbo'}] },
-  gemini: { name:'Gemini', keyPlaceholder:'AIzaSy...', keyLink:'https://aistudio.google.com/app/apikey', keyLinkLabel:'获取 Google AI Studio Key',
-    models:[{v:'gemini-2.0-flash',l:'Gemini 2.0 Flash（推荐）'},{v:'gemini-2.0-pro-exp',l:'Gemini 2.0 Pro'},{v:'gemini-1.5-pro',l:'Gemini 1.5 Pro'},{v:'gemini-1.5-flash',l:'Gemini 1.5 Flash'}] },
-  custom: { name:'自定义', keyPlaceholder:'Bearer Token / API Key', keyLink:null, models:[] }
-};
-
-function selectProvider(id) {
-  aiProvider = id;
-  document.querySelectorAll('.provider-card').forEach(card => {
-    const active = card.dataset.provider === id;
-    card.classList.toggle('active', active);
-    const chk = card.querySelector('.provider-check');
-    if (chk) chk.style.opacity = active ? '1' : '0';
-  });
-  renderAIConfigFields();
-}
-
-function renderAIConfigFields() {
-  const fields = document.getElementById('aiConfigFields');
-  if (!fields) return;
-  const cfg = AI_CONFIGS[aiProvider];
-  const saved = loadAIConfig()[aiProvider] || {};
-  let html = '';
-  if (aiProvider === 'custom') {
-    html = `
-      <div class="form-group"><label>API Endpoint URL</label>
-        <input type="url" class="form-input" id="ai-custom-url" placeholder="https://api.example.com/v1/chat/completions" value="${saved.url||''}"></div>
-      <div class="form-group"><label>API Key</label>
-        <div style="display:flex;gap:8px">
-          <input type="password" class="form-input" id="ai-key" placeholder="${cfg.keyPlaceholder}" value="${saved.key||''}" style="font-family:'DM Mono',monospace;font-size:13px">
-          <button class="btn outline" onclick="toggleKeyVis('ai-key')">👁</button>
-        </div></div>
-      <div class="form-group"><label>模型名称</label>
-        <input type="text" class="form-input" id="ai-model" placeholder="gpt-4o / llama-3 ..." value="${saved.model||''}"></div>
-      <p style="font-size:11px;color:var(--c60);line-height:1.6">需兼容 OpenAI Chat Completions 格式（POST /v1/chat/completions）</p>`;
-  } else {
-    const opts = cfg.models.map(m => `<option value="${m.v}" ${saved.model===m.v?'selected':''}>${m.l}</option>`).join('');
-    html = `
-      <div class="form-group"><label>${cfg.name} API Key</label>
-        <div style="display:flex;gap:8px">
-          <input type="password" class="form-input" id="ai-key" placeholder="${cfg.keyPlaceholder}" value="${saved.key||''}" style="font-family:'DM Mono',monospace;font-size:13px">
-          <button class="btn outline" onclick="toggleKeyVis('ai-key')">👁</button>
-        </div></div>
-      <div class="form-group"><label>模型</label>
-        <select class="form-input" id="ai-model">${opts}</select></div>
-      ${cfg.keyLink ? `<a href="${cfg.keyLink}" target="_blank" class="api-link">→ ${cfg.keyLinkLabel}</a>` : ''}`;
-  }
-  fields.innerHTML = html;
-  updateAIBadge();
-}
-
-function loadAIConfig() {
-  try { return JSON.parse(localStorage.getItem('sip_ai_config') || '{}'); }
-  catch { return {}; }
-}
-
-function saveAIConfig() {
-  const key   = document.getElementById('ai-key')?.value.trim();
-  const model = document.getElementById('ai-model')?.value;
-  const url   = document.getElementById('ai-custom-url')?.value.trim();
-  if (!key) return showToast('请填写 API Key', 'err');
-  if (aiProvider === 'custom' && !url) return showToast('请填写 Endpoint URL', 'err');
-  const saved = loadAIConfig();
-  saved[aiProvider] = { key, model, url };
-  saved._provider = aiProvider;
-  localStorage.setItem('sip_ai_config', JSON.stringify(saved));
-  updateAIBadge();
-  showToast('✅ AI 配置已保存', 'ok');
-}
-
-function getActiveAIConfig() {
-  const saved = loadAIConfig();
-  const provider = saved._provider || 'claude';
-  return { provider, ...(saved[provider] || {}) };
-}
-
-function updateAIBadge() {
-  const cfg = getActiveAIConfig();
-  const badge = document.getElementById('aiStatusBadge');
-  if (!badge) return;
-  if (cfg.key) {
-    badge.className = 'ai-badge ok';
-    badge.textContent = '✓ ' + (AI_CONFIGS[cfg.provider]?.name || cfg.provider);
-  } else {
-    badge.className = 'ai-badge none';
-    badge.textContent = '⚠ 未配置 AI';
-  }
-}
-
-function clearAIConfig() {
-  if (!confirm('确认清除所有 API Keys？')) return;
-  localStorage.removeItem('sip_ai_config');
-  renderAIConfigFields();
-  updateAIBadge();
-  showToast('已清除', 'inf');
-}
-
-async function testAIConfig() {
-  const btn = document.getElementById('testBtn');
-  const status = document.getElementById('aiStatus');
-  if (btn) { btn.disabled = true; btn.textContent = '测试中...'; }
-  if (status) status.textContent = '';
-  try {
-    const result = await callAI('Reply with only the text: ok');
-    if (status) { status.style.color = 'var(--green)'; status.textContent = '✓ 连接正常'; }
-    showToast('✅ AI 连接测试通过', 'ok');
-  } catch(e) {
-    if (status) { status.style.color = 'var(--red)'; status.textContent = '✗ ' + e.message.substring(0,50); }
-    showToast('连接失败: ' + e.message.substring(0,50), 'err');
-  } finally {
-    if (btn) { btn.disabled = false; btn.textContent = '🧪 测试连接'; }
-  }
-}
-
-function toggleKeyVis(id) {
-  const el = document.getElementById(id);
-  if (el) el.type = el.type === 'password' ? 'text' : 'password';
-}
-
-async function callAI(prompt) {
-  const cfg = getActiveAIConfig();
-  if (!cfg.key) {
-    showToast('请先在 ⚙️ 设置 中配置 AI API Key', 'err');
-    showPage('settings', document.querySelectorAll('.nav-btn')[3]);
-    throw new Error('No API key configured');
-  }
-  const { provider, key, model } = cfg;
-
-  if (provider === 'claude') {
-    const res = await fetch('https://api.anthropic.com/v1/messages', {
-      method:'POST', headers:{'Content-Type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01'},
-      body: JSON.stringify({ model: model||'claude-sonnet-4-20250514', max_tokens:4000, messages:[{role:'user',content:prompt}] })
-    });
-    const data = await res.json();
-    if (data.error) throw new Error(data.error.message);
-    return (data.content||[]).filter(b=>b.type==='text').map(b=>b.text).join('');
-  }
-  if (provider === 'openai') {
-    const res = await fetch('https://api.openai.com/v1/chat/completions', {
-      method:'POST', headers:{'Content-Type':'application/json','Authorization':`Bearer ${key}`},
-      body: JSON.stringify({ model: model||'gpt-4o', max_tokens:4000, messages:[{role:'user',content:prompt}] })
-    });
-    const data = await res.json();
-    if (data.error) throw new Error(data.error.message);
-    return data.choices?.[0]?.message?.content || '';
-  }
-  if (provider === 'gemini') {
-    const mdl = model || 'gemini-2.0-flash';
-    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${mdl}:generateContent?key=${key}`, {
-      method:'POST', headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({ contents:[{parts:[{text:prompt}]}], generationConfig:{maxOutputTokens:4000} })
-    });
-    const data = await res.json();
-    if (data.error) throw new Error(data.error.message);
-    return data.candidates?.[0]?.content?.parts?.[0]?.text || '';
-  }
-  if (provider === 'custom') {
-    const url = cfg.url;
-    if (!url) throw new Error('Custom API URL not set');
-    const res = await fetch(url, {
-      method:'POST', headers:{'Content-Type':'application/json','Authorization':`Bearer ${key}`},
-      body: JSON.stringify({ model: model||'default', max_tokens:4000, messages:[{role:'user',content:prompt}] })
-    });
-    const data = await res.json();
-    if (data.error) throw new Error(data.error.message);
-    return data.choices?.[0]?.message?.content || '';
-  }
-  throw new Error('Unknown provider: ' + provider);
-}
-
-
-// Open a property card for editing (scroll to + open notes panel)
-function openPropertyEdit(id) {
-  showPage('properties', document.querySelector('.nav-btn'));
-  setTimeout(() => {
-    const el = document.querySelector(`[data-prop-id="${id}"]`);
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      el.style.outline = '2px solid var(--gold)';
-      setTimeout(() => el.style.outline = '', 2000);
-    }
-  }, 300);
-}
-
-
-// ══════════════════════════════════════════════════════════
-// EDIT PROPERTY MODAL
-// ══════════════════════════════════════════════════════════
 function openEditModal(id) {
-  const p = properties.find(x => x.id === id);
-  if (!p) return;
-
+  const p = properties.find(x=>x.id===id); if(!p) return;
   document.getElementById('editPropId').value = id;
-  document.getElementById('editModalTitle').textContent = p.address && p.address !== '请手动填写地址'
-    ? `✏️ ${p.address}` : '✏️ 编辑房源';
-  document.getElementById('editModalSub').textContent = p.url || '';
-
-  document.getElementById('edit-address').value  = (p.address === '请手动填写地址' ? '' : p.address) || '';
-  document.getElementById('edit-suburb').value   = p.suburb || '';
-  document.getElementById('edit-postcode').value = p.postcode || '';
-  document.getElementById('edit-price').value    = p.price || '';
-  document.getElementById('edit-bedrooms').value = p.bedrooms || '';
-  document.getElementById('edit-bathrooms').value= p.bathrooms || '';
-  document.getElementById('edit-parking').value  = p.parking || '';
-
-  const typeEl = document.getElementById('edit-type');
-  [...typeEl.options].forEach(o => o.selected = o.value === (p.type||'house'));
-
-  const inspTypeEl = document.getElementById('edit-inspType');
-  [...inspTypeEl.options].forEach(o => o.selected = o.value === (p.inspectionType||'public'));
-
-  // Render inspection time rows
-  renderEditInspTimes(p.inspections || []);
-
-  openModal('editModal');
+  document.getElementById('edit-address').value = p.address||'';
+  document.getElementById('edit-suburb').value = p.suburb||'';
+  document.getElementById('edit-postcode').value = p.postcode||'';
+  document.getElementById('edit-price').value = p.price||'';
+  document.getElementById('editModal').classList.add('open');
+}
+function saveEditModal() {
+  const p = properties.find(x=>x.id===document.getElementById('editPropId').value);
+  if(p){ p.address=document.getElementById('edit-address').value; p.suburb=document.getElementById('edit-suburb').value; p.postcode=document.getElementById('edit-postcode').value; p.price=document.getElementById('edit-price').value; p.region=detectRegion(p.postcode); saveToStorage(); refreshAll(); document.getElementById('editModal').classList.remove('open'); }
 }
 
-function renderEditInspTimes(inspections) {
-  const container = document.getElementById('editInspTimes');
-  if (!container) return;
-  if (!inspections.length) {
-    container.innerHTML = '<p style="font-size:12px;color:var(--c60);margin-bottom:4px">暂无看房时间，点击下方添加</p>';
-    return;
-  }
-  container.innerHTML = inspections.map((ins, i) => `
-    <div style="display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:8px;margin-bottom:8px;align-items:center" id="insRow-${i}">
-      <input type="date" class="form-input" id="ins-date-${i}" value="${ins.date||''}" style="font-size:13px">
-      <input type="time" class="form-input" id="ins-start-${i}" value="${ins.startTime||''}" style="font-size:13px">
-      <input type="time" class="form-input" id="ins-end-${i}" value="${ins.endTime||''}" style="font-size:13px">
-      <button class="btn danger" style="padding:8px 10px;font-size:12px" onclick="removeEditInsRow(${i})">✕</button>
+function renderNotes() {
+  document.getElementById('notesGrid').innerHTML = properties.filter(p=>p.rating||p.noteFirst).map(p=>`
+    <div class="prop-card prio-${p.priority||'none'}">
+      <div class="prop-title">${p.address}</div><div class="prop-sub">${p.suburb}</div>
+      ${p.noteFirst?`<div style="margin-top:10px;font-size:12px;color:var(--c60);background:var(--cream);padding:8px;border-radius:6px">📝 ${p.noteFirst}</div>`:''}
     </div>
   `).join('');
 }
 
-function addEditInspTime() {
-  const container = document.getElementById('editInspTimes');
-  const existing = container.querySelectorAll('[id^="insRow-"]').length;
-  const i = existing;
-  // Default: next Saturday 10:00–10:30
-  const today = new Date();
-  const daysToSat = (6 - today.getDay() + 7) % 7 || 7;
-  const nextSat = new Date(today); nextSat.setDate(today.getDate() + daysToSat);
-  const dateStr = nextSat.toISOString().split('T')[0];
-
-  if (existing === 0) container.innerHTML = '';
-  const row = document.createElement('div');
-  row.id = `insRow-${i}`;
-  row.style.cssText = 'display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:8px;margin-bottom:8px;align-items:center';
-  row.innerHTML = `
-    <input type="date" class="form-input" id="ins-date-${i}" value="${dateStr}" style="font-size:13px">
-    <input type="time" class="form-input" id="ins-start-${i}" value="10:00" style="font-size:13px">
-    <input type="time" class="form-input" id="ins-end-${i}" value="10:30" style="font-size:13px">
-    <button class="btn danger" style="padding:8px 10px;font-size:12px" onclick="removeEditInsRow(${i})">✕</button>`;
-  container.appendChild(row);
+// ══ AI & ITINERARY ══
+const AI_CFG = {
+  claude: { url:'https://api.anthropic.com/v1/messages', model:'claude-3-haiku-20240307' },
+  openai: { url:'https://api.openai.com/v1/chat/completions', model:'gpt-4o-mini' },
+  gemini: { url:'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent', param:'key' }
+};
+function selectProvider(id) { aiProvider=id; document.querySelectorAll('.provider-card').forEach(c=>c.classList.toggle('active',c.dataset.provider===id)); renderAIConfigFields(); }
+function renderAIConfigFields() {
+  const saved = JSON.parse(localStorage.getItem('sip_ai_config')||'{}')[aiProvider]||{};
+  document.getElementById('aiConfigFields').innerHTML = `<div class="ai-field-group"><label>API Key</label><input type="password" id="ai-key" value="${saved.key||''}"></div>`;
 }
-
-function removeEditInsRow(i) {
-  document.getElementById(`insRow-${i}`)?.remove();
+function saveAIConfig() {
+  const key = document.getElementById('ai-key').value;
+  const all = JSON.parse(localStorage.getItem('sip_ai_config')||'{}');
+  all[aiProvider] = {key}; all._active = aiProvider;
+  localStorage.setItem('sip_ai_config', JSON.stringify(all));
+  showToast('✅ AI 配置已保存','ok'); updateAIBadge();
 }
-
-function saveEditModal() {
-  const id = document.getElementById('editPropId').value;
-  const p = properties.find(x => x.id === id);
-  if (!p) return;
-
-  const address  = document.getElementById('edit-address').value.trim();
-  const suburb   = document.getElementById('edit-suburb').value.trim();
-  const postcode = document.getElementById('edit-postcode').value.trim();
-
-  if (!suburb) return showToast('Suburb 不能为空', 'err');
-
-  p.address   = address || `（${suburb}）`;
-  p.suburb    = suburb;
-  p.postcode  = postcode;
-  p.price     = document.getElementById('edit-price').value.trim();
-  p.bedrooms  = parseInt(document.getElementById('edit-bedrooms').value) || 0;
-  p.bathrooms = parseInt(document.getElementById('edit-bathrooms').value) || 0;
-  p.parking   = parseInt(document.getElementById('edit-parking').value) || 0;
-  p.type      = document.getElementById('edit-type').value;
-  p.inspectionType = document.getElementById('edit-inspType').value;
-  p.region    = detectRegion(postcode);
-
-  // Collect inspection times
-  const inspections = [];
-  let i = 0;
-  while (document.getElementById(`ins-date-${i}`)) {
-    const date  = document.getElementById(`ins-date-${i}`).value;
-    const start = document.getElementById(`ins-start-${i}`).value;
-    const end   = document.getElementById(`ins-end-${i}`).value;
-    if (date && start) inspections.push({ date, startTime: start, endTime: end || start });
-    i++;
+function updateAIBadge() {
+  const all = JSON.parse(localStorage.getItem('sip_ai_config')||'{}');
+  const badge = document.getElementById('aiStatusBadge');
+  if(all[all._active]?.key) { badge.textContent='✓ '+(all._active.toUpperCase()); badge.style.color='var(--teal)'; }
+}
+async function callAI(prompt) {
+  const all = JSON.parse(localStorage.getItem('sip_ai_config')||'{}');
+  const p = all._active||'claude'; const key = all[p]?.key;
+  if(!key) throw new Error('请先在设置中配置 API Key');
+  if(p==='claude') {
+    const r = await fetch(AI_CFG.claude.url, { method:'POST', headers:{'Content-Type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01'}, body:JSON.stringify({model:AI_CFG.claude.model,max_tokens:2000,messages:[{role:'user',content:prompt}]}) });
+    return (await r.json()).content[0].text;
   }
-  p.inspections = inspections;
-  p._needsUpdate = !address || !postcode;
-
-  saveToStorage();
-  refreshAll();
-  closeModal('editModal');
-  showToast(`✅ ${p.suburb} 已保存`, 'ok');
+  if(p==='openai') {
+    const r = await fetch(AI_CFG.openai.url, { method:'POST', headers:{'Content-Type':'application/json','Authorization':`Bearer ${key}`}, body:JSON.stringify({model:AI_CFG.openai.model,messages:[{role:'user',content:prompt}]}) });
+    return (await r.json()).choices[0].message.content;
+  }
 }
 
-// ══════════════════════════════════════════════════════════
-// SETTINGS
-// ══════════════════════════════════════════════════════════
-function copyToken() {
-  navigator.clipboard.writeText(currentToken);
-  showToast('✅ Token 已复制','ok');
-}
-
-function regenerateToken() {
-  currentToken='SIP-'+Math.random().toString(36).substr(2,12).toUpperCase();
-  document.getElementById('tokenDisplay').textContent=currentToken;
-  document.getElementById('tokenInput').value=currentToken;
-  showToast('Token 已重新生成','inf');
-}
-
-function importJSON() {
+async function generateItinerary() {
+  const eligible = properties.filter(p=>(p.inspections||[]).length);
+  if(!eligible.length) return showToast('没有可排程的房源','err');
+  showLoading('AI 正在计算悉尼最优路线...');
   try {
-    const raw=document.getElementById('jsonImport').value.trim();
-    const arr=JSON.parse(raw);
-    receiveSyncData(Array.isArray(arr)?arr:[arr]);
-    document.getElementById('jsonImport').value='';
-    showToast(`✅ 已导入 ${arr.length} 个房源`,'ok');
-  } catch(e){ showToast('JSON 格式错误','err'); }
+    const prompt = `You are a Sydney route planner. Plan a real estate inspection itinerary for today. 
+    Properties: ${JSON.stringify(eligible.map(p=>({id:p.id, address:p.address, suburb:p.suburb, postcode:p.postcode, priority:p.priority, inspections:p.inspections, isNorth:isNorth(p.postcode), parking:hasParking(p.suburb)})))}
+    Rules: 1. If consecutive stops change isNorth, insert "bridge_crossing" event. 2. If parking=true, add 8min buffer. 3. Return ONLY valid JSON array: [{"date":"YYYY-MM-DD","time":"HH:MM","endTime":"HH:MM","eventType":"inspection|transit|bridge","propertyId":"id","address":"","suburb":"","notes":""}]`;
+    const txt = await callAI(prompt);
+    const m = txt.replace(/```json|```/g,'').match(/\[[\s\S]*\]/);
+    renderItinerary(JSON.parse(m[0]));
+    showToast('🗺️ 作战地图已生成！','ok');
+  } catch(e) { console.error(e); showToast('行程生成失败: '+e.message,'err'); }
+  hideLoading();
 }
 
-function clearAllData() {
-  if(!confirm('确认清空所有房源数据？此操作不可撤销。')) return;
-  properties=[];
-  saveToStorage(); refreshAll();
-  document.getElementById('itineraryOutput').style.display='none';
-  document.getElementById('generateCta').style.display='block';
-  showToast('已清空','inf');
+function renderItinerary(items) {
+  document.getElementById('generateCta').style.display='none'; document.getElementById('itineraryOutput').style.display='block';
+  document.getElementById('timelineWrap').innerHTML = items.map(it=>`
+    <div class="tl-item"><div class="tl-dot" style="background:${it.eventType==='bridge'?'var(--red)':'var(--gold)'}"></div>
+      <div class="tl-card ${it.eventType==='bridge'?'c-bridge':'c-star'}">
+        <div class="tl-time-row"><span class="tl-time">${it.time||''}</span></div>
+        <div class="tl-addr">${it.address||(it.eventType==='bridge'?'🌉 跨桥拥堵缓冲 +15min':'')}</div>
+        <div class="tl-meta"><span>${it.notes||''}</span></div>
+      </div>
+    </div>
+  `).join('');
 }
 
-function exportCSV() {
-  const headers=['地址','Suburb','邮编','价格','房型','卧室','卫浴','看房类型','开放时间','优先级','评分','第一印象'];
-  const rows=properties.map(p=>[
-    p.address,p.suburb,p.postcode,p.price||'POA',p.type||'',p.bedrooms||0,p.bathrooms||0,
-    p.inspectionType==='public'?'公开看房':'需预约',
-    (p.inspections||[]).map(i=>`${i.date} ${i.startTime}-${i.endTime}`).join('; '),
-    p.priority||'none',p.rating||'',
-    (p.noteFirst||'').replace(/\n/g,' ')
-  ]);
-  const csv=[headers,...rows].map(r=>r.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(',')).join('\n');
-  const a=document.createElement('a');
-  a.href='data:text/csv;charset=utf-8,\uFEFF'+encodeURIComponent(csv);
-  a.download=`看房数据_${new Date().toISOString().split('T')[0]}.csv`;
-  a.click();
-  showToast('✅ CSV 已导出','ok');
-}
+// ══ UTILS ══
+function showPage(id, btn) { document.querySelectorAll('.page').forEach(p=>p.classList.remove('active')); document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active')); document.getElementById('page-'+id).classList.add('active'); btn.classList.add('active'); }
+function showToast(msg,type='inf'){ const t=document.getElementById('toast'); t.textContent=msg; t.className=`toast show ${type}`; setTimeout(()=>t.classList.remove('show'),3000); }
+function showLoading(msg){ document.getElementById('loadingMsg').textContent=msg; document.getElementById('loadingOverlay').classList.add('on'); }
+function hideLoading(){ document.getElementById('loadingOverlay').classList.remove('on'); }
 
-function exportItinerary() {
-  const el=document.getElementById('timelineWrap');
-  if(!el.innerHTML.trim()) return showToast('请先生成行程','err');
-  const txt='悉尼看房作战地图\n'+'='.repeat(40)+'\n\n'+
-    properties.filter(p=>(p.inspections||[]).length).map(p=>
-      p.inspections.map(i=>`[${i.date} ${i.startTime}–${i.endTime}] ${p.address}, ${p.suburb}\n${p.noteFirst?'  笔记: '+p.noteFirst.substring(0,60):'  '}`).join('\n')
-    ).join('\n');
-  const a=document.createElement('a');
-  a.href='data:text/plain;charset=utf-8,'+encodeURIComponent(txt);
-  a.download=`看房行程_${new Date().toISOString().split('T')[0]}.txt`;
-  a.click();
-  showToast('✅ 行程已导出','ok');
-}
-
-// ══════════════════════════════════════════════════════════
-// NAV & UTILS
-// ══════════════════════════════════════════════════════════
-function showPage(id, btn) {
-  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
-  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
-  document.getElementById('page-'+id).classList.add('active');
-  if(btn) btn.classList.add('active');
-}
-
-function updateNavBadges() {
-  document.getElementById('navBadgeProp').textContent=properties.length;
-  document.getElementById('navBadgeNotes').textContent=properties.filter(p=>p.rating>0||p.noteFirst||p.noteDetail||p.noteFollowup).length;
-}
-
-const t2m=t=>{if(!t)return 0;const[h,m]=t.split(':').map(Number);return h*60+m;};
-const m2t=m=>`${Math.floor(m/60).toString().padStart(2,'0')}:${(m%60).toString().padStart(2,'0')}`;
-
-function showToast(msg,type='inf'){
-  const t=document.getElementById('toast');
-  t.textContent=msg;t.className=`toast show ${type}`;
-  clearTimeout(t._to);t._to=setTimeout(()=>t.classList.remove('show'),3400);
-}
-function showLoading(msg){document.getElementById('loadingMsg').textContent=msg;document.getElementById('loadingOverlay').classList.add('on');}
-function hideLoading(){document.getElementById('loadingOverlay').classList.remove('on');}
-
-// ── Demo data ────────────────────────────────────────────
 function loadDemoData() {
-  const sat=getWeekend(0),sun=getWeekend(1);
+  const sat=getWeekend(0);
   properties=[
-    {id:'d1',url:'#',address:'45 Bardwell Road',suburb:'Mosman',postcode:'2088',state:'NSW',type:'house',bedrooms:4,bathrooms:2,parking:2,price:'$4,800,000',inspectionType:'public',priority:'star',inspections:[{date:sat,startTime:'10:00',endTime:'10:30'}],region:detectRegion('2088'),source:'domain.com.au',rating:4,noteFirst:'采光极好，北向，花园大。但厨房需要翻新。',checklist:['采光好','地段好'],noteFollowup:'确认 strata levy，查 council rates'},
-    {id:'d2',url:'#',address:'12 Cremorne Road',suburb:'Cremorne',postcode:'2090',state:'NSW',type:'apartment',bedrooms:3,bathrooms:2,parking:1,price:'$2,100,000',inspectionType:'public',priority:'eye',inspections:[{date:sat,startTime:'11:00',endTime:'11:30'}],region:detectRegion('2090'),source:'realestate.com.au',rating:3,noteFirst:'景观不错，但面积偏小。'},
-    {id:'d3',url:'#',address:'88 Crown Street',suburb:'Surry Hills',postcode:'2010',state:'NSW',type:'townhouse',bedrooms:3,bathrooms:2,parking:1,price:'$2,650,000',inspectionType:'public',priority:'none',inspections:[{date:sat,startTime:'13:00',endTime:'13:30'}],region:detectRegion('2010'),source:'domain.com.au',rating:0},
-    {id:'d4',url:'#',address:'3 Vaucluse Road',suburb:'Vaucluse',postcode:'2030',state:'NSW',type:'house',bedrooms:5,bathrooms:4,parking:3,price:'POA',inspectionType:'private',priority:'none',inspections:[],region:detectRegion('2030'),source:'manual',rating:0},
-    {id:'d5',url:'#',address:'101 Glebe Point Road',suburb:'Glebe',postcode:'2037',state:'NSW',type:'house',bedrooms:4,bathrooms:2,parking:1,price:'$3,200,000',inspectionType:'public',priority:'star',inspections:[{date:sun,startTime:'10:30',endTime:'11:00'}],region:detectRegion('2037'),source:'realestate.com.au',rating:5,noteFirst:'完美！必须出价。格局、采光、位置都是10分。',checklist:['采光好','户型方正','地段好','近商圈'],noteFollowup:'联系律师准备�
+    {id:'d1',address:'45 Bardwell Road',suburb:'Mosman',postcode:'2088',type:'house',price:'$4,800,000',inspectionType:'public',priority:'star',inspections:[{date:sat,startTime:'10:00',endTime:'10:30'}],noteFirst:'采光极好，北向。',checklist:['采光好']},
+    {id:'d2',address:'101 Glebe Point Road',suburb:'Glebe',postcode:'2037',type:'house',price:'$3,200,000',inspectionType:'public',priority:'star',inspections:[{date:sat,startTime:'11:30',endTime:'12:00'}],checklist:['采光好','地段好'],noteFollowup:'联系律师准备看合同'}
+  ];
+  refreshAll();
+}
+function getWeekend(offset) { const d=new Date(),day=d.getDay(),toSat=(6-day+7)%7||7; d.setDate(d.getDate()+toSat+offset); return d.toISOString().split('T')[0]; }
+
+window.onload = function() {
+  document.getElementById('loginScreen').style.display = 'flex';
+};
+</script>
+</body>
+</html>
